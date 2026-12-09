@@ -77,6 +77,16 @@
    "entities": []
   },
   {
+   "lab": "anthropic",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "published": "2026-12-04T12:00:00Z",
+   "date_precision": "day",
+   "category": "Scaling laws",
+   "id": "ed911eca18",
+   "entities": []
+  },
+  {
    "lab": "openai",
    "title": "Sierra completes 3 months of work in 2 days with Codex",
    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
@@ -1223,21 +1233,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-09T15:02:56Z",
+   "checked": "2026-12-09T15:26:24Z",
    "items_fetched": 1450
   },
   "deepmind": {
-   "ok": false,
-   "checked": "2026-12-09T15:02:56Z",
-   "error": "not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "checked": "2026-12-09T15:26:24Z",
+   "items_fetched": 100
   },
   "anthropic": {
-   "ok": false,
-   "checked": "2026-12-09T15:02:56Z",
-   "error": "parsed 0 items (source format may have changed)"
+   "ok": true,
+   "checked": "2026-12-09T15:26:24Z",
+   "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-09T15:02:56Z",
+ "fetched_at": "2026-12-09T15:26:24Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1258,7 +1268,7 @@
  "seed_note": null,
  "window": {
   "start": "2026-11-09T00:00:00Z",
-  "end": "2026-12-09T15:02:57Z",
+  "end": "2026-12-09T15:26:25Z",
   "feed_start": "2026-12-02T00:00:00Z"
  }
 }
