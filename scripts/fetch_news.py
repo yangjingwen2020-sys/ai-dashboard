@@ -15,10 +15,24 @@ ROOT = Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "config/sources.json").read_text())
 RAW = ROOT / "data/news_raw.json"
 
-def http_get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": CFG["user_agent"]})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read().decode("utf-8", "replace")
+def http_get(url, tries=3):
+    """GET with retries; some sites intermittently answer cloud IPs with a non-feed page."""
+    import time
+    last = None
+    for n in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={
+                "User-Agent": CFG["user_agent"],
+                "Accept": "application/rss+xml, application/xml, text/xml, text/html;q=0.8, */*;q=0.5"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                text = r.read().decode("utf-8", "replace").lstrip("\ufeff \t\r\n")
+            if url.endswith(".xml") and not text.startswith("<"):
+                raise ValueError("not XML, starts with: " + repr(text[:60]))
+            return text
+        except Exception as e:
+            last = e
+            time.sleep(4 * (n + 1))
+    raise last
 
 def parse_rss(xml_text, lab):
     root = ET.fromstring(xml_text)
