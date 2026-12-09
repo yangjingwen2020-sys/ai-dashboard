@@ -38,30 +38,31 @@ def parse_rss(xml_text, lab):
 MONTHS = {m: i for i, m in enumerate(
     ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], 1)}
 
+def _txt(x):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
+
 def parse_anthropic(page, lab="anthropic"):
-    """Best-effort: anthropic.com has no RSS. Find /news/<slug> links and a nearby 'Mon D, YYYY' date.
+    """Best-effort: anthropic.com has no RSS. Every newsroom tile has a <time>Mon D, YYYY</time>
+    followed (within a few KB) by <a href=...><h2|h3>Title</h3></a>; category is the link text just before <time>.
     Markup changes will break this -> health check flags 0 items."""
     items, seen = [], set()
-    for m in re.finditer(r'<a[^>]+href="((?:https://www\.anthropic\.com)?/news/[^"#?]+)"[^>]*>(.*?)</a>', page, re.S):
-        href, inner = m.group(1), m.group(2)
+    for t in re.finditer(r"<time[^>]*>\s*([A-Z][a-z]{2}) (\d{1,2}), (\d{4})\s*</time>", page):
+        if t.group(1) not in MONTHS:
+            continue
+        tail = page[t.end(): t.end() + 4000]
+        h = re.search(r'<a[^>]+href="([^"#?]+)"[^>]*>(?:(?!</a>).)*?<h\d[^>]*>(.*?)</h\d>', tail, re.S)
+        if not h:
+            continue
+        href = h.group(1)
         url = href if href.startswith("http") else "https://www.anthropic.com" + href
-        if url in seen:
+        title = _txt(h.group(2))
+        if not title or url in seen:
             continue
-        text = re.sub(r"<[^>]+>", "\n", inner)
-        parts = [html.unescape(p).strip() for p in text.split("\n") if p.strip()]
-        d = re.search(r"([A-Z][a-z]{2}) (\d{1,2}), (\d{4})", " ".join(parts))
-        if not d or d.group(1) not in MONTHS:
-            continue
-        rest = [p for p in parts if not re.fullmatch(r"[A-Z][a-z]{2} \d{1,2}, \d{4}", p)]
-        if len(rest) < 1:
-            continue
-        # title is usually the longest text chunk; the short one is the category label
-        title = max(rest, key=len)
-        cat = next((p for p in rest if p != title and len(p) < 25), "")
+        c = re.findall(r"<a[^>]*>([^<]*)</a>", page[max(0, t.start() - 400): t.start()])
         seen.add(url)
         items.append({"lab": lab, "title": title, "url": url,
-                      "published": f"{d.group(3)}-{MONTHS[d.group(1)]:02d}-{int(d.group(2)):02d}T12:00:00Z",
-                      "date_precision": "day", "category": cat})
+                      "published": f"{t.group(3)}-{MONTHS[t.group(1)]:02d}-{int(t.group(2)):02d}T12:00:00Z",
+                      "date_precision": "day", "category": _txt(c[-1]) if c else ""})
     return items
 
 def main():
@@ -72,13 +73,14 @@ def main():
     health, now = {}, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     known = {i["url"] for i in old["items"]}
     new_found = []
+    recent = (datetime.now(timezone.utc) - timedelta(days=CFG.get("feed_days", 7))).strftime("%Y-%m-%dT%H:%M:%SZ")
     for lab, src in CFG["labs"].items():
         try:
             text = http_get(src["url"])
             new = parse_rss(text, lab) if src["type"] == "rss" else parse_anthropic(text, lab)
             if not new:
                 raise ValueError("parsed 0 items (source format may have changed)")
-            new_found += [i for i in new if i["url"] not in known]
+            new_found += [i for i in new if i["url"] not in known and i["published"] >= recent]
             merged = {i["url"]: i for i in by_lab.get(lab, [])}
             for i in new:
                 merged[i["url"]] = i          # keep history, refresh known items
