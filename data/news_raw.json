@@ -1260,19 +1260,19 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-09T15:47:49Z",
+   "checked": "2026-12-09T15:59:42Z",
    "items_fetched": 1450
   },
   "deepmind": {
-   "ok": false,
-   "checked": "2026-12-09T15:47:49Z",
-   "error": "not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "checked": "2026-12-09T15:59:42Z",
+   "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-09T15:47:49Z",
+   "checked": "2026-12-09T15:59:42Z",
    "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-09T15:47:49Z"
+ "fetched_at": "2026-12-09T15:59:42Z"
 }
