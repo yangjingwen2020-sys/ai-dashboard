@@ -10,7 +10,8 @@ concurrency: {group: dashboard, cancel-in-progress: false}
 jobs:
   update:
     runs-on: ubuntu-latest
-    environment: {name: github-pages, url: "${{ steps.deploy.outputs.page_url }}"}
+    outputs:
+      changed: ${{ steps.save.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,13 +27,21 @@ jobs:
           MAIL_TO: ${{ secrets.MAIL_TO }}
         run: python scripts/notify_github.py
       - name: Save updated data
+        id: save
         run: |
           git config user.name "dashboard-bot"; git config user.email "bot@users.noreply.github.com"
           git add data site/data
           git diff --cached --quiet || git commit -m "chore: update github weekly"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
+          echo "changed=true" >> "$GITHUB_OUTPUT"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: {path: site}
-      - id: deploy
+  deploy:
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    environment: {name: github-pages, url: "${{ steps.deployment.outputs.page_url }}"}
+    steps:
+      - id: deployment
         uses: actions/deploy-pages@v4
