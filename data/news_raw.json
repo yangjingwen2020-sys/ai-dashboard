@@ -1,12 +1,28 @@
 {
  "items": [
   {
+   "lab": "openai",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "published": "2026-12-08T18:00:00Z",
+   "date_precision": "time",
+   "category": "Security"
+  },
+  {
    "lab": "deepmind",
    "title": "Nano Banana 3 brings precise creative control to your images",
    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
    "published": "2026-12-08T14:20:38Z",
    "date_precision": "time",
    "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "published": "2026-12-08T08:00:00Z",
+   "date_precision": "time",
+   "category": "Startup"
   },
   {
    "lab": "openai",
@@ -161,12 +177,84 @@
    "category": "Company"
   },
   {
+   "lab": "openai",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "published": "2026-11-30T08:00:00Z",
+   "date_precision": "time",
+   "category": "Startup"
+  },
+  {
+   "lab": "openai",
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "published": "2026-11-30T00:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "published": "2026-11-30T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
    "lab": "deepmind",
    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
    "published": "2026-11-24T13:07:53Z",
    "date_precision": "time",
    "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "published": "2026-11-24T13:00:00Z",
+   "date_precision": "time",
+   "category": "Science"
+  },
+  {
+   "lab": "openai",
+   "title": "Searching for distant planets with Astra",
+   "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+   "published": "2026-11-24T11:00:00Z",
+   "date_precision": "time",
+   "category": "Science"
+  },
+  {
+   "lab": "openai",
+   "title": "Clay helps sales teams win with Codex and ChatGPT",
+   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "published": "2026-11-24T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "How Intentful uses dots to make more time for growth",
+   "url": "https://openai.com/business/customer-stories/intentful-dots",
+   "published": "2026-11-24T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "url": "https://openai.com/business/customer-stories/ifood",
+   "published": "2026-11-24T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "OpenAI and Cisco introduce Shirudo",
+   "url": "https://openai.com/index/introducing-shirudo",
+   "published": "2026-11-23T21:20:00Z",
+   "date_precision": "time",
+   "category": "Security"
   },
   {
    "lab": "deepmind",
@@ -177,12 +265,100 @@
    "category": ""
   },
   {
+   "lab": "openai",
+   "title": "Connected intelligence for in-house legal",
+   "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+   "published": "2026-11-23T08:00:00Z",
+   "date_precision": "time",
+   "category": "Webinars"
+  },
+  {
+   "lab": "openai",
+   "title": "Richpanel helps companies automate 50% of support in 30 days",
+   "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+   "published": "2026-11-23T08:00:00Z",
+   "date_precision": "time",
+   "category": "Startup"
+  },
+  {
+   "lab": "openai",
+   "title": "Perplexity and Intelligence",
+   "url": "https://openai.com/index/perplexity-and-intelligence",
+   "published": "2026-11-22T00:00:00Z",
+   "date_precision": "time",
+   "category": "Research"
+  },
+  {
    "lab": "anthropic",
    "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
    "url": "https://www.anthropic.com/news/ipo-close",
    "published": "2026-11-20T12:00:00Z",
    "date_precision": "day",
    "category": "Announcements"
+  },
+  {
+   "lab": "openai",
+   "title": "Combatting adversarial distillation",
+   "url": "https://openai.com/index/combatting-adversarial-distillation",
+   "published": "2026-11-20T10:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+   "url": "https://openai.com/business/customer-stories/hebbia",
+   "published": "2026-11-20T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Can AI help scientists identify promising drug candidates?",
+   "url": "https://openai.com/index/introducing-medchembench",
+   "published": "2026-11-20T00:00:00Z",
+   "date_precision": "time",
+   "category": "Research"
+  },
+  {
+   "lab": "openai",
+   "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+   "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+   "published": "2026-11-19T08:00:00Z",
+   "date_precision": "time",
+   "category": "Engineering"
+  },
+  {
+   "lab": "openai",
+   "title": "See PR scans in action",
+   "url": "https://openai.com/business/learn/pr-scans-demo",
+   "published": "2026-11-19T00:00:00Z",
+   "date_precision": "time",
+   "category": "Demos"
+  },
+  {
+   "lab": "openai",
+   "title": "Get started with Daybreak Blue",
+   "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+   "published": "2026-11-19T00:00:00Z",
+   "date_precision": "time",
+   "category": "Demos"
+  },
+  {
+   "lab": "openai",
+   "title": "Explore the Codex Security Plugin",
+   "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+   "published": "2026-11-19T00:00:00Z",
+   "date_precision": "time",
+   "category": "Demos"
+  },
+  {
+   "lab": "openai",
+   "title": "Deploying Daybreak Red",
+   "url": "https://openai.com/business/learn/deploying-daybreak-red",
+   "published": "2026-11-19T00:00:00Z",
+   "date_precision": "time",
+   "category": "Guides"
   },
   {
    "lab": "deepmind",
@@ -217,6 +393,222 @@
    "category": "Announcements"
   },
   {
+   "lab": "openai",
+   "title": "The Silent Consensus",
+   "url": "https://openai.com/index/the-silent-consensus",
+   "published": "2026-11-18T10:00:00Z",
+   "date_precision": "time",
+   "category": "Intelligence Age"
+  },
+  {
+   "lab": "openai",
+   "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+   "url": "https://openai.com/business/customer-stories/sumitomo-life",
+   "published": "2026-11-18T08:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Research acceleration: The jagged frontier",
+   "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+   "published": "2026-11-18T08:00:00Z",
+   "date_precision": "time",
+   "category": "Research"
+  },
+  {
+   "lab": "openai",
+   "title": "Inside the Codex sandbox",
+   "url": "https://openai.com/index/inside-the-codex-sandbox",
+   "published": "2026-11-18T08:00:00Z",
+   "date_precision": "time",
+   "category": "Engineering"
+  },
+  {
+   "lab": "openai",
+   "title": "Managing frontier AI risk: From training to deployment",
+   "url": "https://openai.com/index/managing-frontier-ai-risk",
+   "published": "2026-11-18T06:00:00Z",
+   "date_precision": "time",
+   "category": "Safety and Alignment"
+  },
+  {
+   "lab": "openai",
+   "title": "Advancing chip design with OpenAI models",
+   "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+   "published": "2026-11-18T00:00:00Z",
+   "date_precision": "time",
+   "category": "Research"
+  },
+  {
+   "lab": "openai",
+   "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+   "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+   "published": "2026-11-18T00:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
+   "title": "Introducing GPT-6.2 Astra and Sol",
+   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+   "published": "2026-11-17T17:45:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "Introducing ChatGPT for Sales",
+   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+   "published": "2026-11-17T08:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "Strengthening NATO and allied cyber defenses with AI",
+   "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+   "published": "2026-11-17T00:00:00Z",
+   "date_precision": "time",
+   "category": "Global Affairs"
+  },
+  {
+   "lab": "openai",
+   "title": "Introducing OpenAI for Chile",
+   "url": "https://openai.com/index/introducing-openai-for-chile",
+   "published": "2026-11-17T00:00:00Z",
+   "date_precision": "time",
+   "category": "Global Affairs"
+  },
+  {
+   "lab": "openai",
+   "title": "Astra for Law leads in legal intelligence",
+   "url": "https://openai.com/index/astra-law-6-2",
+   "published": "2026-11-17T00:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
+   "title": "Broadening access to AI for scientists",
+   "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+   "published": "2026-11-16T17:00:00Z",
+   "date_precision": "time",
+   "category": "Research"
+  },
+  {
+   "lab": "openai",
+   "title": "Strengthening the fight against online child sexual abuse with new tools and support",
+   "url": "https://openai.com/index/strengthening-online-child-safety",
+   "published": "2026-11-16T17:00:00Z",
+   "date_precision": "time",
+   "category": "Safety and Alignment"
+  },
+  {
+   "lab": "openai",
+   "title": "Science at the Frontier: How scientists use ChatGPT",
+   "url": "https://openai.com/index/science-at-the-frontier",
+   "published": "2026-11-16T12:00:00Z",
+   "date_precision": "time",
+   "category": "Research"
+  },
+  {
+   "lab": "openai",
+   "title": "How Revolut raises ambition without lowering the bar",
+   "url": "https://openai.com/business/customer-stories/revolut",
+   "published": "2026-11-16T09:30:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
+   "url": "https://openai.com/index/lvmh-media-division-partnership",
+   "published": "2026-11-16T09:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
+   "title": "Our first phase of embedded assessments",
+   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+   "published": "2026-11-16T08:00:00Z",
+   "date_precision": "time",
+   "category": "Safety and Alignment"
+  },
+  {
+   "lab": "openai",
+   "title": "More ways to move care forward with ChatGPT for Healthcare",
+   "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+   "published": "2026-11-16T06:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "Advancing computer-use agents for healthcare teams",
+   "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+   "published": "2026-11-16T06:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "The King’s Trust and OpenAI launch £1m partnership",
+   "url": "https://openai.com/index/the-kings-trust-and-openai",
+   "published": "2026-11-16T00:00:00Z",
+   "date_precision": "time",
+   "category": "Global Affairs"
+  },
+  {
+   "lab": "openai",
+   "title": "At Holiday Extras, dots get to work before anyone asks",
+   "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
+   "published": "2026-11-16T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "A step toward defining the Standard Model on a lattice",
+   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
+   "published": "2026-11-15T22:00:01Z",
+   "date_precision": "time",
+   "category": "Science"
+  },
+  {
+   "lab": "openai",
+   "title": "Our new blog for science",
+   "url": "https://openai.com/index/our-new-blog-for-science",
+   "published": "2026-11-15T22:00:00Z",
+   "date_precision": "time",
+   "category": "Science"
+  },
+  {
+   "lab": "openai",
+   "title": "Introducing ChatGPT Wallet",
+   "url": "https://openai.com/index/introducing-chatgpt-wallet",
+   "published": "2026-11-13T15:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+   "url": "https://openai.com/business/customer-stories/shield",
+   "published": "2026-11-13T08:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+   "url": "https://openai.com/business/customer-stories/amplitude",
+   "published": "2026-11-12T20:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
    "lab": "deepmind",
    "title": "Introducing Gemini 4 Hydrogen",
    "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
@@ -225,10 +617,66 @@
    "category": ""
   },
   {
+   "lab": "openai",
+   "title": "Gondola doubles revenue as its team builds more with Codex",
+   "url": "https://openai.com/business/customer-stories/gondola",
+   "published": "2026-11-12T12:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Holiday Extras is rethinking what it can build with Codex",
+   "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
+   "published": "2026-11-12T09:30:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Supporting research on AI and children’s safety",
+   "url": "https://openai.com/index/children-first-declaration",
+   "published": "2026-11-12T00:00:00Z",
+   "date_precision": "time",
+   "category": "Global Affairs"
+  },
+  {
+   "lab": "openai",
+   "title": "ChatGPT Ads increases its market presence in 44 countries",
+   "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
+   "published": "2026-11-12T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Gilbert + Tobin rethinks the business of law with AI",
+   "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
+   "published": "2026-11-12T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
    "lab": "deepmind",
    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
    "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
    "published": "2026-11-11T15:00:15Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "ChatGPT Plus for veterans and servicemembers",
+   "url": "https://openai.com/index/chatgpt-plus-for-veterans",
+   "published": "2026-11-11T08:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
+   "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
+   "url": "https://openai.com/index/jiostar-vijay-seshadri",
+   "published": "2026-11-11T00:00:00Z",
    "date_precision": "time",
    "category": ""
   },
@@ -249,6 +697,14 @@
    "category": ""
   },
   {
+   "lab": "openai",
+   "title": "Helping caregivers use AI in everyday life",
+   "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
+   "published": "2026-11-10T12:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
    "lab": "anthropic",
    "title": "Anthropic launches roadshow for proposed initial public offering",
    "url": "https://www.anthropic.com/news/roadshow-launch",
@@ -265,12 +721,68 @@
    "category": ""
   },
   {
+   "lab": "openai",
+   "title": "Introducing Businesses in ChatGPT",
+   "url": "https://openai.com/index/introducing-businesses-chatgpt",
+   "published": "2026-11-10T10:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "Closing the AI guidance gap in education",
+   "url": "https://openai.com/index/closing-ai-guidance-gap-education",
+   "published": "2026-11-10T09:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
+   "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+   "url": "https://openai.com/index/singapore-airlines-travel-work",
+   "published": "2026-11-10T08:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Work at the Frontier: AI’s effect on freelance work",
+   "url": "https://openai.com/index/ai-effect-on-freelance-work",
+   "published": "2026-11-10T07:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
+   "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+   "url": "https://openai.com/index/cogent-security",
+   "published": "2026-11-10T00:00:00Z",
+   "date_precision": "time",
+   "category": "Startup"
+  },
+  {
    "lab": "deepmind",
    "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
    "published": "2026-11-09T19:51:47Z",
    "date_precision": "time",
    "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "ChatGPT Enterprise now available in AWS Marketplace",
+   "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
+   "published": "2026-11-09T19:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+   "url": "https://openai.com/index/control-room",
+   "published": "2026-11-09T13:00:00Z",
+   "date_precision": "time",
+   "category": "Safety and Alignment"
   },
   {
    "lab": "anthropic",
@@ -281,12 +793,332 @@
    "category": "Announcements"
   },
   {
+   "lab": "openai",
+   "title": "CodeRabbit scales agentic software development and ships 20x more",
+   "url": "https://openai.com/index/coderabbit-codex-daybreak",
+   "published": "2026-11-09T08:00:00Z",
+   "date_precision": "time",
+   "category": "Startup"
+  },
+  {
+   "lab": "openai",
+   "title": "Kuken Industries searches 70 years of drawings in minutes",
+   "url": "https://openai.com/index/kuken",
+   "published": "2026-11-09T08:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "How VistaPrint helps small businesses get the word out",
+   "url": "https://openai.com/ads/customers/vistaprint",
+   "published": "2026-11-09T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
+   "url": "https://openai.com/index/partnering-with-hacktron",
+   "published": "2026-11-06T08:00:00Z",
+   "date_precision": "time",
+   "category": "Security"
+  },
+  {
+   "lab": "openai",
+   "title": "Measuring how AI agents handle everyday wet-lab science",
+   "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+   "published": "2026-11-06T00:00:00Z",
+   "date_precision": "time",
+   "category": "Publication"
+  },
+  {
+   "lab": "openai",
+   "title": "Cult.fit builds operational muscle with Codex",
+   "url": "https://openai.com/index/cultfit-builds-with-codex",
+   "published": "2026-11-05T20:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
    "lab": "deepmind",
    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
    "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
    "published": "2026-11-05T17:05:16Z",
    "date_precision": "time",
    "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Australian universities are creating AI-native graduates",
+   "url": "https://openai.com/index/australian-universities-ai-native-graduates",
+   "published": "2026-11-05T17:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
+   "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
+   "url": "https://openai.com/index/introducing-gpt-6-cyber",
+   "published": "2026-11-05T09:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "Merge builds product and business tools with OpenAI technology",
+   "url": "https://openai.com/index/merge-builds-with-openai",
+   "published": "2026-11-05T08:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Setting a new standard for responsible AI infrastructure",
+   "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
+   "published": "2026-11-05T02:00:00Z",
+   "date_precision": "time",
+   "category": "Global Affairs"
+  },
+  {
+   "lab": "openai",
+   "title": "Flipsnack grows product signups with conversion optimization",
+   "url": "https://openai.com/ads/customers/flipsnack",
+   "published": "2026-11-05T00:45:15Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Franklin Templeton uses OpenAI to support investment research",
+   "url": "https://openai.com/index/franklin-templeton",
+   "published": "2026-11-05T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "OpenAI to acquire Pierre Computer Company, Inc.",
+   "url": "https://openai.com/index/openai-to-acquire-pierre",
+   "published": "2026-11-04T14:30:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
+   "title": "A thousand fewer paths to root",
+   "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
+   "published": "2026-11-04T08:00:00Z",
+   "date_precision": "time",
+   "category": "Security"
+  },
+  {
+   "lab": "openai",
+   "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
+   "url": "https://openai.com/index/daybreak-red-aws-govcloud",
+   "published": "2026-11-04T07:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "Introducing Images 2.6",
+   "url": "https://openai.com/index/introducing-images-2-6",
+   "published": "2026-11-04T00:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
+   "url": "https://openai.com/index/devrev-enterprise-self-service",
+   "published": "2026-11-04T00:00:00Z",
+   "date_precision": "time",
+   "category": "Startup"
+  },
+  {
+   "lab": "deepmind",
+   "title": "Agentic cheminformatics with Google Antigravity",
+   "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+   "published": "2026-11-03T17:01:49Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Accelerating engineering for the physical world",
+   "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
+   "published": "2026-11-03T12:00:00Z",
+   "date_precision": "time",
+   "category": "Research"
+  },
+  {
+   "lab": "openai",
+   "title": "How Cisco defends at machine speed with OpenAI",
+   "url": "https://openai.com/index/cisco-cyber",
+   "published": "2026-11-03T08:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Heimstaden is changing residential real estate management with AI",
+   "url": "https://openai.com/index/heimstaden",
+   "published": "2026-11-03T08:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+   "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+   "published": "2026-11-03T00:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
+   "title": "Preparing our next security sprint to harden OpenAI",
+   "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
+   "published": "2026-11-02T18:00:00Z",
+   "date_precision": "time",
+   "category": "Security"
+  },
+  {
+   "lab": "openai",
+   "title": "Rewarding defenders with bigger bug bounties",
+   "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
+   "published": "2026-11-02T18:00:00Z",
+   "date_precision": "time",
+   "category": "Security"
+  },
+  {
+   "lab": "openai",
+   "title": "Scaling Git at OpenAI",
+   "url": "https://openai.com/index/scaling-git-at-openai",
+   "published": "2026-11-02T15:30:00Z",
+   "date_precision": "time",
+   "category": "Engineering"
+  },
+  {
+   "lab": "openai",
+   "title": "Introducing the Grid Protectors Program",
+   "url": "https://openai.com/index/grid-protectors-program",
+   "published": "2026-11-02T15:00:00Z",
+   "date_precision": "time",
+   "category": "Global Affairs"
+  },
+  {
+   "lab": "openai",
+   "title": "LifeVal",
+   "url": "https://openai.com/index/lifeval",
+   "published": "2026-11-02T09:00:00Z",
+   "date_precision": "time",
+   "category": "Research"
+  },
+  {
+   "lab": "openai",
+   "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+   "url": "https://openai.com/index/dan-driscoll-joins-openai",
+   "published": "2026-11-02T00:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
+   "title": "Qodo builds context into AI code review with Codex",
+   "url": "https://openai.com/index/qodo-codex-plugin",
+   "published": "2026-11-02T00:00:00Z",
+   "date_precision": "time",
+   "category": "Startup"
+  },
+  {
+   "lab": "deepmind",
+   "title": "Speeding up planning decisions with AI",
+   "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+   "published": "2026-10-30T14:18:30Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Making it easier for websites to express AI training preferences",
+   "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+   "published": "2026-10-30T09:30:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
+   "title": "Community safety report and new protections for teens",
+   "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
+   "published": "2026-10-30T09:00:00Z",
+   "date_precision": "time",
+   "category": "Safety and Alignment"
+  },
+  {
+   "lab": "openai",
+   "title": "Fair use benefits everyone",
+   "url": "https://openai.com/index/fair-use-benefits-everyone",
+   "published": "2026-10-30T00:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
+   "title": "An updated Model Spec for more capable and beneficial AI",
+   "url": "https://openai.com/index/updated-model-spec",
+   "published": "2026-10-29T17:00:00Z",
+   "date_precision": "time",
+   "category": "Safety and Alignment"
+  },
+  {
+   "lab": "openai",
+   "title": "How we detect frontier model misalignment",
+   "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+   "published": "2026-10-29T09:00:00Z",
+   "date_precision": "time",
+   "category": "Security"
+  },
+  {
+   "lab": "openai",
+   "title": "How Ropes & Gray is developing AI for transactional diligence",
+   "url": "https://openai.com/index/ropes-gray-ai-diligence",
+   "published": "2026-10-29T07:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
+   "url": "https://openai.com/index/credit-saison",
+   "published": "2026-10-29T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Evernote turns AI-driven discovery into paid subscriptions",
+   "url": "https://openai.com/ads/customers/evernote",
+   "published": "2026-10-28T19:40:49Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "deepmind",
+   "title": "Gemini 4 Carbon: Our next frontier model",
+   "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+   "published": "2026-10-28T17:00:58Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
+   "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
+   "published": "2026-10-28T13:15:00Z",
+   "date_precision": "time",
+   "category": "Company"
   },
   {
    "lab": "anthropic",
@@ -297,12 +1129,84 @@
    "category": "Announcements"
   },
   {
+   "lab": "openai",
+   "title": "The future of the firm",
+   "url": "https://openai.com/index/the-future-of-the-firm",
+   "published": "2026-10-28T10:00:00Z",
+   "date_precision": "time",
+   "category": "Intelligence Age"
+  },
+  {
+   "lab": "openai",
+   "title": "Legora is building the agentic operating system for legal work",
+   "url": "https://openai.com/index/legora",
+   "published": "2026-10-28T09:30:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "deepmind",
+   "title": "Genie 4: A new generation of world simulation",
+   "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+   "published": "2026-10-27T16:01:38Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
    "lab": "anthropic",
    "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
    "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
    "published": "2026-10-27T12:00:00Z",
    "date_precision": "day",
    "category": "Partnerships"
+  },
+  {
+   "lab": "openai",
+   "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
+   "url": "https://openai.com/index/oracle-apps-in-chatgpt",
+   "published": "2026-10-27T07:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
+   "title": "How Check Point accelerates vulnerability research with Daybreak",
+   "url": "https://openai.com/index/check-point-daybreak",
+   "published": "2026-10-27T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Greptile takes bug detection beyond code review with GPT-6 Astra",
+   "url": "https://openai.com/index/greptile-code-review-codex-astra",
+   "published": "2026-10-26T22:00:00Z",
+   "date_precision": "time",
+   "category": "Startup"
+  },
+  {
+   "lab": "openai",
+   "title": "Introducing GPT-6.1 Terra",
+   "url": "https://openai.com/index/introducing-gpt-6-1-terra",
+   "published": "2026-10-26T18:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "Working with academic communities to build scientific understanding",
+   "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
+   "published": "2026-10-26T14:30:00Z",
+   "date_precision": "time",
+   "category": "Research"
+  },
+  {
+   "lab": "openai",
+   "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
+   "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
+   "published": "2026-10-26T13:45:00Z",
+   "date_precision": "time",
+   "category": "Security"
   },
   {
    "lab": "anthropic",
@@ -313,74 +1217,46 @@
    "category": "Announcements"
   },
   {
-   "lab": "anthropic",
-   "title": "Donating Agent Skills to the Agentic AI Foundation",
-   "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "published": "2026-10-22T12:00:00Z",
-   "date_precision": "day",
-   "category": "Product"
+   "lab": "openai",
+   "title": "ChatGPT’s expanding world of work",
+   "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
+   "published": "2026-10-26T10:00:00Z",
+   "date_precision": "time",
+   "category": "Research"
   },
   {
-   "lab": "anthropic",
-   "title": "Open call for guest investigators in the life sciences",
-   "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "published": "2026-10-22T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements"
+   "lab": "openai",
+   "title": "How Fanatics and OpenAI streamline the fan experience",
+   "url": "https://openai.com/index/fanatics-streamline-fan-experience",
+   "published": "2026-10-26T07:00:00Z",
+   "date_precision": "time",
+   "category": ""
   },
   {
-   "lab": "anthropic",
-   "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
-   "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "published": "2026-10-21T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements"
-  },
-  {
-   "lab": "anthropic",
-   "title": "Investing in the public benefit",
-   "url": "https://www.anthropic.com/news/public-benefit-fund",
-   "published": "2026-10-18T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements"
-  },
-  {
-   "lab": "anthropic",
-   "title": "An update on independent evaluators",
-   "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
-   "published": "2026-10-15T12:00:00Z",
-   "date_precision": "day",
-   "category": "Policy"
-  },
-  {
-   "lab": "anthropic",
-   "title": "Preparing for the 2026 US midterms",
-   "url": "https://www.anthropic.com/news/2026-us-midterms",
-   "published": "2026-10-14T12:00:00Z",
-   "date_precision": "day",
-   "category": "Safeguards"
+   "lab": "openai",
+   "title": "How Ultrafast cut incident investigation from hours to minutes at OpenAI",
+   "url": "https://openai.com/index/openai-cut-incident-investigation",
+   "published": "2026-10-26T07:00:00Z",
+   "date_precision": "time",
+   "category": "OpenAI on OpenAI"
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-08T18:06:00Z",
-   "items_fetched": 15,
-   "note": "seed"
+   "checked": "2026-12-09T14:47:40Z",
+   "items_fetched": 1450
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-09T06:05:00Z",
-   "items_fetched": 15,
-   "note": "seed"
+   "checked": "2026-12-09T14:47:40Z",
+   "items_fetched": 100
   },
   "anthropic": {
-   "ok": true,
-   "checked": "2026-12-09T05:45:00Z",
-   "items_fetched": 15,
-   "note": "seed"
+   "ok": false,
+   "checked": "2026-12-09T14:47:40Z",
+   "error": "parsed 0 items (source format may have changed)"
   }
  },
- "fetched_at": "2026-12-09T06:05:00Z",
- "seed_note": "首批数据由网页读取工具从三家官方源取得，不是自动流水线的结果；部署后由 scripts/fetch_news.py 每日覆盖。"
+ "fetched_at": "2026-12-09T14:47:40Z"
 }
