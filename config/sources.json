@@ -16,7 +16,7 @@
       "url": "https://www.anthropic.com/news"
     }
   },
-  "user_agent": "ai-dashboard/0.1 (personal news dashboard; contact: YOUR_EMAIL)",
+  "user_agent": "ai-dashboard/0.1 (personal news dashboard; contact: yangjingwen2020@gmail.com)",
   "keep_days": 45,
   "feed_days": 7,
   "graph_days": 30
