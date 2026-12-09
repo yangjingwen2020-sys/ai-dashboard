@@ -1,0 +1,14 @@
+{
+  "_comment": "Entity dictionary used to link related news. Add terms freely; match is case-insensitive regex on the title. Keep terms SPECIFIC (a product/series/event); generic words like 'Claude' or 'ChatGPT' create false links.",
+  "entities": {
+    "Gemini 4": "gemini 4",
+    "Google Antigravity": "antigravity",
+    "Anthropic IPO": "initial public offering|\\bIPO\\b|S-1|roadshow",
+    "密码学联合声明": "cryptograph",
+    "Codex": "codex"
+  },
+  "same_event": {
+    "jaccard_min": 0.5,
+    "max_days_apart": 3
+  }
+}

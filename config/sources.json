@@ -1,0 +1,23 @@
+{
+  "labs": {
+    "openai": {
+      "name": "OpenAI",
+      "type": "rss",
+      "url": "https://openai.com/news/rss.xml"
+    },
+    "deepmind": {
+      "name": "Google DeepMind",
+      "type": "rss",
+      "url": "https://deepmind.google/blog/rss.xml"
+    },
+    "anthropic": {
+      "name": "Anthropic",
+      "type": "html",
+      "url": "https://www.anthropic.com/news"
+    }
+  },
+  "user_agent": "ai-dashboard/0.1 (personal news dashboard; contact: YOUR_EMAIL)",
+  "keep_days": 45,
+  "feed_days": 7,
+  "graph_days": 30
+}

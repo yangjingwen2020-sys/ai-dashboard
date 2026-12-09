@@ -1,0 +1,15 @@
+{
+  "_comment": "13F filers tracked. cik = the filer you named; reporting_cik = the entity whose 13F-HR actually carries the holdings (differs only when the filer sends a 13F-NT notice pointing to a parent).",
+  "institutions": [
+    {"key": "berkshire",   "name": "Berkshire Hathaway",              "cik": "1067983"},
+    {"key": "bridgewater", "name": "Bridgewater Associates",          "cik": "1350694"},
+    {"key": "citadel",     "name": "Citadel Advisors",                "cik": "1423053"},
+    {"key": "renaissance", "name": "Renaissance Technologies",        "cik": "1037389"},
+    {"key": "soros",       "name": "Soros Fund Management",           "cik": "1029160"},
+    {"key": "pershing",    "name": "Pershing Square",                 "cik": "1336528", "reporting_cik": "2026053",
+     "redirect_note": "Pershing Square Capital Management 自 2026 年二季度起只提交 13F-NT（通知），声明持仓并入母公司 Pershing Square Inc.（CIK 2026053）的报告。下面显示的是后者的 13F。"},
+    {"key": "tiger",       "name": "Tiger Global Management",         "cik": "1167483"},
+    {"key": "scion",       "name": "Scion Asset Management",          "cik": "1649339"}
+  ],
+  "stale_after_days": 200
+}

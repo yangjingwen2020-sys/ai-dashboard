@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 情报看板</title>
+<meta name="claude:search" content="个人信息看板：汇总 Anthropic、OpenAI、Google DeepMind 的官方新闻，并用时间线关联图展示相互关联的报道（同一事件、同一产品系列）。每条新闻都链接到官方原文。另有 GitHub 周榜和机构 13F 持仓两个板块，目前为占位。风格为简洁的数据看板，支持深色模式。">
+<style>
+:root{color-scheme:light;--bg:#f6f6f4;--surface:#fff;--ink:#191919;--ink2:#666;--line:#e4e4e0;--grid:#ececE8;--anthropic:#f47230;--openai:#00b894;--deepmind:#257de0;--accent:#257de0;--warn:#a15c00;--ok:#008a17;--bad:#c0272d}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#111;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#2d2d2d;--grid:#262626;--anthropic:#e76624;--openai:#00a888;--deepmind:#338ced;--accent:#338ced;--warn:#e0a040;--ok:#0aac23;--bad:#eb6263}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,"PingFang SC","Noto Sans SC",sans-serif}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.bar{display:flex;align-items:center;gap:24px;flex-wrap:wrap;padding:12px 0}
+h1{font-size:17px;margin:0;font-weight:650}
+nav{display:flex;gap:4px}
+nav a{padding:6px 12px;border-radius:8px;text-decoration:none;color:var(--ink2)}
+nav a[aria-current=page]{background:var(--bg);color:var(--ink);font-weight:600}
+nav small{opacity:.7}
+</style>
+<header><div class="wrap bar">
+  <h1>AI 情报看板</h1>
+  <nav aria-label="板块">
+    <a href="#news" data-tab="news">① 官方新闻</a>
+    <a href="#github" data-tab="github">② GitHub 周榜</a>
+    <a href="#13f" data-tab="13f">③ 13F 持仓</a>
+  </nav>
+</div></header>
+
+<main class="wrap" id="tab-news">
+<style>
+section{margin:22px 0}
+h2{font-size:15px;margin:0 0 4px;font-weight:650}
+.sub{color:var(--ink2);margin:0 0 12px;font-size:13px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.health{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:12.5px;color:var(--ink2)}
+.health b{color:var(--ink);font-weight:600}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:baseline}
+.note{margin-top:8px;font-size:12.5px;color:var(--warn)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:4px 11px;border-radius:999px;cursor:pointer;font:inherit;font-size:13px}
+.chip[aria-pressed=false]{opacity:.5}
+.chip .dot{margin-right:6px}
+.search{margin-left:auto;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:5px 10px;border-radius:8px;font:inherit;min-width:200px}
+</style>
+<section>
+  <div class="card">
+    <div class="health" id="health"></div>
+    <div class="note" id="seedNote" hidden></div>
+  </div>
+</section>
+
+<section>
+  <h2>关联图：哪些新闻彼此有关</h2>
+  <p class="sub">横轴为时间，每条泳道是一家公司，圆点是一篇官方文章。<b>实线</b>连接不同公司发布的同一事件；<b>虚线弧</b>连接同一产品或事件系列的先后报道，线上文字是系列名。点击圆点或下方卡片可聚焦一组。</p>
+  <div class="card" style="padding:8px 8px 4px">
+    <div style="overflow-x:auto"><svg id="graph" role="img" aria-label="新闻关联时间线" style="width:100%;min-width:760px;height:auto;display:block"></svg></div>
+    <div id="legend" class="health" style="padding:4px 10px 8px"></div>
+  </div>
+  <div id="tip" role="tooltip" hidden></div>
+</section>
+
+<style>
+#tip{position:fixed;z-index:20;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 9px;border-radius:7px;font-size:12.5px;max-width:320px;box-shadow:0 4px 14px #0003}
+.clusters{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:12px}
+.cl{cursor:pointer;transition:opacity .15s,border-color .15s}
+.cl[data-dim=true]{opacity:.35}
+.cl[data-sel=true]{border-color:var(--ink)}
+.cl h3{margin:0 0 6px;font-size:14px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.badge{font-size:11px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);color:var(--ink2);font-weight:500}
+.cl ol{list-style:none;margin:0;padding:0}
+.cl li{display:flex;gap:8px;align-items:baseline;padding:3px 0;font-size:13px}
+.cl time{color:var(--ink2);font-size:12px;flex:none;width:42px}
+</style>
+<section>
+  <h2>关联事件簇</h2>
+  <p class="sub">图里连在一起的文章按簇列出，也是关联图的文字版。</p>
+  <div class="clusters" id="clusters"></div>
+</section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:900px){.cols{grid-template-columns:1fr}}
+.col h3{margin:0 0 8px;font-size:14px}
+.item{padding:9px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:0}
+.item a{text-decoration:none;font-weight:550}
+.item a:hover{text-decoration:underline}
+.meta{color:var(--ink2);font-size:12px;margin-top:2px}
+.warnb{color:var(--warn)}
+.empty{color:var(--ink2);padding:8px 0}
+</style>
+<section>
+  <h2>三家最新官方新闻</h2>
+  <p class="sub">当日及回溯 7 天；标题保留原文，点击跳转官方页面。</p>
+  <div class="filters" id="filters"></div>
+  <div class="cols" id="cols"></div>
+</section>
+<footer style="color:var(--ink2);font-size:12px;margin:30px 0 40px">数据来源：OpenAI 与 Google DeepMind 的官方 RSS，Anthropic 官方新闻页（无 RSS，抓取页面）。关联关系由标题相似度和实体词表计算得出，规则见 config/entities.json，不使用 AI 改写内容。</footer>
+</main>
+
+<main class="wrap" id="tab-github" hidden>
+<style>
+.gh-row{display:grid;grid-template-columns:34px 1fr 230px;gap:6px 14px;padding:12px 0;border-top:1px solid var(--line);align-items:start}
+.gh-row:first-child{border-top:0}
+.gh-rank{font-size:18px;font-weight:650;color:var(--ink2);text-align:center}
+.gh-name{font-weight:600;text-decoration:none;font-size:15px}
+.gh-name:hover{text-decoration:underline}
+.gh-name small{font-weight:400;color:var(--ink2)}
+.gh-desc{color:var(--ink2);font-size:13px;margin:2px 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.gh-meta{font-size:12px;color:var(--ink2);display:flex;gap:12px;flex-wrap:wrap}
+.gh-bar{height:8px;border-radius:4px;background:var(--accent);min-width:3px}
+.gh-gain{font-size:15px;font-weight:650;margin-bottom:4px}
+.gh-chg{font-size:11.5px;margin-left:6px;color:var(--ink2);font-weight:500}
+@media (max-width:720px){.gh-row{grid-template-columns:30px 1fr}.gh-row>div:last-child{grid-column:2}}
+.langs{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--ink2)}
+.langs b{color:var(--ink)}
+</style>
+<section><div class="card"><div class="health" id="ghHealth"></div><div class="note" id="ghSeed" hidden></div></div></section>
+<section>
+  <h2>② GitHub 每周新增星标前十</h2>
+  <p class="sub" id="ghSub"></p>
+  <div class="card" id="ghList"></div>
+</section>
+<section>
+  <h2>本周前十的语言分布</h2>
+  <div class="card"><div class="langs" id="ghLangs"></div></div>
+</section>
+<footer style="color:var(--ink2);font-size:12px;margin:30px 0 40px">数据来源：GitHub 官方 Trending 周榜页面（github.com/trending?since=weekly）上标注的"本周新增星标"，取页面内新增最多的前 10 个，再用 GitHub 官方 API 核对总星标。Trending 页面是 GitHub 自己筛选出的候选列表，不保证覆盖所有本周星标增长很多的仓库。榜单容易被刷量影响，页面会标出 fork 数高于星标数等异常迹象，仅供参考。</footer>
+</main>
+<main class="wrap" id="tab-13f" hidden>
+<style>
+table.t{width:100%;border-collapse:collapse;font-size:13px}
+table.t th{text-align:left;font-weight:600;color:var(--ink2);font-size:12px;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.t td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+table.t .r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.t tr.pick{cursor:pointer}
+table.t tr.pick:hover td{background:var(--bg)}
+table.t tr[aria-selected=true] td{background:var(--bg);font-weight:600}
+.xs{font-size:11.5px;color:var(--ink2)}
+.up{color:var(--ok)}.dn{color:var(--bad)}
+.pill{display:inline-block;font-size:11px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);color:var(--ink2);margin-left:6px}
+.pill.w{color:var(--warn);border-color:var(--warn)}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:900px){.f-grid{grid-template-columns:1fr}}
+.wbar{height:6px;border-radius:3px;background:var(--accent);min-width:2px}
+.ovx{overflow-x:auto}
+.notebox{border:1px solid var(--line);border-left:3px solid var(--warn);border-radius:8px;padding:8px 12px;margin:0 0 10px;font-size:13px;background:var(--surface)}
+</style>
+<section><div class="card"><div class="health" id="fHealth"></div><div class="note" id="fSeed" hidden></div></div></section>
+<section>
+  <h2>③ 八家机构 13F 持仓：最新一期概览</h2>
+  <p class="sub">每家取 SEC EDGAR 上最近两个报告期的 13F，比较持仓变动。点一行看详情。</p>
+  <div class="card ovx"><table class="t" id="fOverview"></table></div>
+</section>
+<section id="fDetail"></section>
+<section>
+  <h2>共同动向</h2>
+  <p class="sub">在多家机构的“变动最大 8 项”里同时出现的股票（只统计各家变动榜内的项目，不是全部持仓；已停止申报的机构不计入）。</p>
+  <div class="card ovx"><table class="t" id="fCommon"></table></div>
+</section>
+<footer style="color:var(--ink2);font-size:12px;margin:30px 0 40px">数据来源：SEC EDGAR 的 13F-HR 申报（data.sec.gov 与 sec.gov/Archives），每家的持仓合计已与申报表自带合计核对。13F 只覆盖多头持仓的美国上市证券，季度结束后最多 45 天才披露，所以比实际交易晚；期权按标的名义金额计，不等于真实敞口；个别持仓可能申请了保密处理。“增持/减持”是按股数比较，金额是股数变化乘以本季末均价的估算，不是实际成交额。</footer>
+</main>
+
+<script src="data/news.js"></script>
+<script src="data/github.js"></script>
+<script src="data/f13.js"></script>
+<script>
+(function(){
+const D = window.NEWS || {items:[],edges:[],clusters:[],health:{},labs:{}};
+const LAB = {anthropic:"Anthropic", openai:"OpenAI", deepmind:"Google DeepMind"};
+const LANES = ["anthropic","openai","deepmind"];
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const byId = Object.fromEntries(D.items.map(i=>[i.id,i]));
+const fmtD = iso => iso.slice(5,10).replace("-","/");
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let selected = null, active = new Set(LANES), q = "";
+
+/* tabs via hash */
+function route(){
+  const t = ["news","github","13f"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "news";
+  for (const id of ["news","github","13f"]) document.getElementById("tab-"+id).hidden = id!==t;
+  document.querySelectorAll("nav a").forEach(a=>{ a.dataset.tab===t ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"); });
+}
+addEventListener("hashchange", route); route();
+
+/* health strip */
+(function(){
+  const h = document.getElementById("health");
+  h.innerHTML = LANES.map(l=>{
+    const s = D.health[l]; const ok = s && s.ok;
+    return `<span><span class="dot" style="background:${ok?"var(--ok)":"var(--bad)"}"></span><b>${LAB[l]}</b> ${ok?"正常":"抓取失败"}${s?` · 检查于 ${s.checked.slice(0,16).replace("T"," ")} UTC`:""}${s&&!ok?` · ${esc(s.error||"")}`:""}</span>`;
+  }).join("");
+  if (D.seed_note){ const n=document.getElementById("seedNote"); n.hidden=false; n.textContent="⚠ "+D.seed_note; }
+})();
+
+/* graph */
+function drawGraph(){
+  const svg = document.getElementById("graph");
+  const W=1100, padL=160, padR=30, laneH=118, top=26, H=top+laneH*3+34;
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  const start = +new Date(D.window.start), end = +new Date(D.window.end);
+  const x = iso => padL + (new Date(iso)-start)/(end-start)*(W-padL-padR);
+  const laneY = l => top + LANES.indexOf(l)*laneH + laneH/2;
+  const cs = {anthropic:css("--anthropic"),openai:css("--openai"),deepmind:css("--deepmind")};
+  const ink=css("--ink"), ink2=css("--ink2"), grid=css("--grid"), line=css("--line");
+  const win = D.items.filter(i=>+new Date(i.published)>=start);
+  // positions with vertical stacking for same lab+day
+  const pos={}, groups={};
+  win.forEach(i=>{ (groups[i.lab+Math.floor(+new Date(i.published)/72e5)] ||= []).push(i); });
+  Object.values(groups).forEach(g=>g.forEach((i,k)=>{ pos[i.id]={x:x(i.published), y:laneY(i.lab)+(k-(g.length-1)/2)*11}; }));
+  const inCluster = {}; D.clusters.forEach((c,ci)=>c.ids.forEach(id=>inCluster[id]=ci));
+  let s = "";
+  // lanes + weekly grid
+  LANES.forEach((l,k)=>{ const y=top+k*laneH;
+    s+=`<rect x="${padL-8}" y="${y+4}" width="${W-padL-padR+16}" height="${laneH-8}" rx="10" fill="none" stroke="${line}"/>`;
+    s+=`<circle cx="14" cy="${y+laneH/2}" r="5" fill="${cs[l]}"/><text x="26" y="${y+laneH/2+4}" fill="${ink}" font-size="13" font-weight="600">${LAB[l]}</text>`; });
+  for (let t=Math.ceil(start/(7*864e5))*7*864e5; t<=end; t+=7*864e5){
+    const gx = padL+(t-start)/(end-start)*(W-padL-padR); const d=new Date(t).toISOString();
+    s+=`<line x1="${gx}" x2="${gx}" y1="${top}" y2="${top+laneH*3}" stroke="${grid}"/><text x="${gx}" y="${H-10}" fill="${ink2}" font-size="11" text-anchor="middle">${fmtD(d)}</text>`; }
+  // edges
+  const labelled = new Set();
+  D.edges.forEach(e=>{
+    const a=pos[e.a], b=pos[e.b]; if(!a||!b) return;
+    const ci = inCluster[e.a]; const op = selected===null||selected===ci ? 1 : .15;
+    if(e.type==="same_event"){
+      s+=`<line data-c="${ci}" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="${ink}" stroke-width="2.5" opacity="${op}"/>`;
+    } else {
+      const la=byId[e.a].lab, lb=byId[e.b].lab, col=cs[la];
+      const mx=(a.x+b.x)/2, lift=Math.min(46,Math.abs(b.x-a.x)/4+16);
+      const cy = (la===lb ? Math.min(a.y,b.y)-lift : (a.y+b.y)/2);
+      s+=`<path data-c="${ci}" d="M${a.x},${a.y} Q${mx},${cy} ${b.x},${b.y}" fill="none" stroke="${col}" stroke-width="1.8" stroke-dasharray="5 4" opacity="${op}"/>`;
+      if(!labelled.has(e.label)){ labelled.add(e.label);
+        s+=`<text x="${mx}" y="${(la===lb? (Math.min(a.y,b.y)+cy)/2 - 6 : cy-5)}" fill="${ink}" font-size="11.5" font-weight="600" text-anchor="middle" opacity="${op}" stroke="${css("--surface")}" stroke-width="4" paint-order="stroke">${esc(e.label)}</text>`; }
+    }
+  });
+  // nodes (2px surface ring)
+  const surf = css("--surface");
+  win.forEach(i=>{ const p=pos[i.id]; const ci=inCluster[i.id]; const rel = ci!==undefined;
+    const op = selected===null ? (rel?1:.55) : (selected===ci?1:.15);
+    s+=`<circle class="nd" data-id="${i.id}" cx="${p.x}" cy="${p.y}" r="${rel?6.5:4.5}" fill="${cs[i.lab]}" stroke="${surf}" stroke-width="2" opacity="${op}" style="cursor:pointer"/>`; });
+  svg.innerHTML = s;
+  svg.querySelectorAll(".nd").forEach(n=>{
+    const i = byId[n.dataset.id];
+    n.addEventListener("mousemove",ev=>tip(ev,`<b>${LAB[i.lab]}</b> · ${fmtD(i.published)}<br>${esc(i.title)}`));
+    n.addEventListener("mouseleave",()=>document.getElementById("tip").hidden=true);
+    n.addEventListener("click",()=>{ const ci=inCluster[i.id]; if(ci!==undefined){ selected = selected===ci?null:ci; refresh(); } else window.open(i.url,"_blank"); });
+  });
+  document.getElementById("legend").innerHTML =
+    `<span><svg width="30" height="8"><line x1="0" x2="30" y1="4" y2="4" stroke="${ink}" stroke-width="2.5"/></svg> 不同公司的同一事件</span>`+
+    `<span><svg width="30" height="8"><line x1="0" x2="30" y1="4" y2="4" stroke="${ink2}" stroke-width="1.8" stroke-dasharray="5 4"/></svg> 同一系列的先后报道</span>`+
+    `<span>大点 = 有关联，小淡点 = 暂无关联；图中为最近 30 天</span>`;
+}
+function tip(ev,html){ const t=document.getElementById("tip"); t.innerHTML=html; t.hidden=false; t.style.left=Math.min(ev.clientX+14,innerWidth-340)+"px"; t.style.top=(ev.clientY+14)+"px"; }
+
+/* clusters */
+function drawClusters(){
+  const el=document.getElementById("clusters");
+  if(!D.clusters.length){ el.innerHTML='<div class="empty">暂时没有发现关联的新闻。</div>'; return; }
+  el.innerHTML = D.clusters.map((c,ci)=>`
+    <div class="card cl" data-ci="${ci}" data-sel="${selected===ci}" data-dim="${selected!==null&&selected!==ci}">
+      <h3>${esc(c.topics.join(" / ")||"同一事件")}
+        ${c.cross_lab?'<span class="badge">跨公司</span>':''}${c.same_event?'<span class="badge">同一事件</span>':''}</h3>
+      <ol>${c.ids.map(id=>{const i=byId[id];return `<li><time>${fmtD(i.published)}</time><span class="dot" style="background:var(--${i.lab});flex:none"></span><span><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a> <span class="meta">${LAB[i.lab]}</span></span></li>`}).join("")}</ol>
+    </div>`).join("");
+  el.querySelectorAll(".cl").forEach(n=>n.addEventListener("click",ev=>{ if(ev.target.closest("a")) return; const ci=+n.dataset.ci; selected = selected===ci?null:ci; refresh(); }));
+}
+
+/* feed */
+function drawFeed(){
+  document.getElementById("filters").innerHTML =
+    LANES.map(l=>`<button class="chip" data-l="${l}" aria-pressed="${active.has(l)}"><span class="dot" style="background:var(--${l})"></span>${LAB[l]}</button>`).join("")+
+    `<input class="search" id="q" placeholder="搜索标题…" value="${esc(q)}" aria-label="搜索标题">`;
+  document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{ const l=b.dataset.l; active.has(l)?active.delete(l):active.add(l); drawFeed(); });
+  const qi=document.getElementById("q"); qi.oninput=()=>{ q=qi.value; drawFeedCols(); };
+  drawFeedCols();
+}
+function drawFeedCols(){
+  document.getElementById("cols").innerHTML = LANES.filter(l=>active.has(l)).map(l=>{
+    const list = D.items.filter(i=>i.lab===l && i.published>=D.window.feed_start && i.title.toLowerCase().includes(q.toLowerCase()));
+    return `<div class="card col"><h3><span class="dot" style="background:var(--${l})"></span>${LAB[l]}</h3>`+
+      (list.length? list.map(i=>`<div class="item"><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+        <div class="meta">${i.published.slice(0,10)}${i.date_precision==="day"?"（仅日期）":""}${i.category?" · "+esc(i.category):""}</div></div>`).join("") : '<div class="empty">没有匹配的文章</div>')+`</div>`;
+  }).join("");
+}
+function refresh(){ drawGraph(); drawClusters(); }
+
+/* 13F */
+(function(){
+  const F = window.F13; if(!F) return;
+  const money = v => { const a=Math.abs(v), sg=v<0?"-":""; return a>=1e9? sg+"$"+(a/1e9).toFixed(2)+"B" : a>=1e6? sg+"$"+(a/1e6).toFixed(1)+"M" : sg+"$"+(a/1e3).toFixed(0)+"K"; };
+  const sh = n => Number(n).toLocaleString("en-US");
+  const arrow = v => v>0 ? '<span class="up">▲</span>' : v<0 ? '<span class="dn">▼</span>' : "";
+  const I = F.institutions; let pick = I[0].key;
+  const ok = F.health && Object.values(F.health).every(h=>h.ok);
+  document.getElementById("fHealth").innerHTML = `<span><span class="dot" style="background:${ok?"var(--ok)":"var(--bad)"}"></span><b>SEC EDGAR</b> ${ok?"正常":"部分机构抓取失败"} · 数据生成于 ${F.generated_at.slice(0,10)}</span>`+
+    I.map(i=>{const h=F.health[i.key]; return h&&!h.ok?`<span class="warnb">${esc(i.name)}：${esc(h.error||"失败")}</span>`:""}).join("");
+  if(F.seed_note){ const n=document.getElementById("fSeed"); n.hidden=false; n.textContent="⚠ "+F.seed_note; }
+  function overview(){
+    const rows = I.map(i=>{ const d=(i.total-i.prev_total)/i.prev_total*100, c=i.counts;
+      return `<tr class="pick" data-k="${i.key}" aria-selected="${i.key===pick}"><td>${esc(i.name)}${i.status==="stale"?'<span class="pill w">已停止申报</span>':""}${i.top10_option_share>=30?'<span class="pill w">含大量期权</span>':""}${i.redirect_note?'<span class="pill">并入母公司申报</span>':""}</td>
+        <td>${i.period}<div class="xs">提交 ${i.filed}</div></td><td class="r">${money(i.total)}<div class="xs">${arrow(d)} ${d.toFixed(1)}% vs 上期</div></td><td class="r">${sh(i.n)}</td>
+        <td class="r">${c.new}</td><td class="r">${c.exited}</td><td class="r">${c.increased}</td><td class="r">${c.decreased}</td></tr>`; }).join("");
+    document.getElementById("fOverview").innerHTML = `<thead><tr><th>机构</th><th>报告期</th><th class="r">持仓总值</th><th class="r">持仓数</th><th class="r">新建仓</th><th class="r">清仓</th><th class="r">增持</th><th class="r">减持</th></tr></thead><tbody>${rows}</tbody>`;
+    document.querySelectorAll("#fOverview tr.pick").forEach(r=>r.onclick=()=>{ pick=r.dataset.k; overview(); detail(); });
+  }
+  const chg = (title, rows, kind) => `<div class="card"><h3 style="margin:0 0 6px;font-size:14px">${title}</h3>${rows.length? `<div class="ovx"><table class="t"><thead><tr><th>标的</th><th class="r">${kind==="chg"?"金额变化(估)":"持仓市值"}</th><th class="r">${kind==="chg"?"股数变化":"股数"}</th></tr></thead><tbody>`+
+      rows.map(r=> kind==="chg"
+        ? `<tr><td>${esc(r[0])}<div class="xs">${esc(r[1])}</div></td><td class="r">${arrow(r[2])} ${money(r[2])}</td><td class="r">${r[3]>0?"+":""}${sh(r[3])}<div class="xs">${r[4]>0?"+":""}${r[4]}%</div></td></tr>`
+        : `<tr><td>${esc(r[0])}<div class="xs">${esc(r[1])}</div></td><td class="r">${money(r[2])}</td><td class="r">${sh(r[3])}</td></tr>`).join("")+`</tbody></table></div>` : '<div class="empty">本期没有</div>'}</div>`;
+  function detail(){
+    const i = I.find(x=>x.key===pick); const mx = Math.max(...i.top.map(r=>r[4]));
+    const notes = [i.redirect_note, i.status_note, i.extra_note, i.top10_option_share>=30?`前十大持仓里约 ${i.top10_option_share}% 是期权（Put/Call）。13F 按标的股票的名义金额计，不代表真实盈亏敞口，占比和变动需谨慎解读。`:"", i.value_check===false?"我们算出的持仓合计与申报表自带合计不一致，请以 EDGAR 原文为准。":""].filter(Boolean);
+    document.getElementById("fDetail").innerHTML = `<h2>${esc(i.name)} <span class="xs">${esc(i.sec_name)} · CIK ${i.reporting_cik}</span></h2>
+      <p class="sub">${i.period} 对比 ${i.prev_period}。持仓总值 ${money(i.total)}（上期 ${money(i.prev_total)}），${sh(i.n)} 个标的。<a href="${esc(i.edgar_url)}" target="_blank" rel="noopener">在 SEC 查看原始申报 →</a>${i.value_check===true?' · 持仓合计已与申报表核对一致':''}</p>
+      ${notes.map(n=>`<div class="notebox">${esc(n)}</div>`).join("")}
+      <div class="card" style="margin-bottom:12px"><h3 style="margin:0 0 6px;font-size:14px">前十大持仓（占总值比例）</h3><div class="ovx"><table class="t"><tbody>${i.top.map(r=>`<tr><td>${esc(r[0])}<div class="xs">${esc(r[1])}</div></td><td class="r">${money(r[2])}</td><td class="r">${r[4]}%</td><td style="width:26%"><div class="wbar" style="width:${Math.max(2,r[4]/mx*100)}%" aria-hidden="true"></div></td></tr>`).join("")}</tbody></table></div></div>
+      <div class="f-grid">${chg("新建仓（按市值）",i.new,"pos")}${chg("清仓（按上期市值）",i.exited,"pos")}${chg("增持最多",i.increased,"chg")}${chg("减持最多",i.decreased,"chg")}</div>
+      <p class="xs" style="margin-top:6px">每类只列金额最大的 8 项，完整数量见上表计数。</p>`;
+  }
+  function common(){
+    const m={};
+    I.filter(i=>i.status!=="stale").forEach(i=>[["新建仓",i.new,1],["增持",i.increased,1],["清仓",i.exited,-1],["减持",i.decreased,-1]].forEach(([a,rows,sg])=>rows.forEach(r=>{
+      const k=r[1]; (m[k] ||= {name:r[0].replace(/ \((Put|Call)\)$/,""),list:[]}).list.push({inst:i.name,act:a,sg,v:Math.abs(r[2]),opt:/\((Put|Call)\)$/.test(r[0])}); })));
+    const rows = Object.values(m).filter(x=>new Set(x.list.map(y=>y.inst)).size>=2).sort((a,b)=>new Set(b.list.map(y=>y.inst)).size-new Set(a.list.map(y=>y.inst)).size || b.list.reduce((s,y)=>s+y.v,0)-a.list.reduce((s,y)=>s+y.v,0)).slice(0,14);
+    document.getElementById("fCommon").innerHTML = `<thead><tr><th>标的</th><th>各家动作</th></tr></thead><tbody>`+(rows.length?rows.map(x=>`<tr><td>${esc(x.name)}</td><td>${x.list.map(y=>`<span style="white-space:nowrap">${y.sg>0?'<span class="up">▲</span>':'<span class="dn">▼</span>'} ${esc(y.inst)} ${y.act}${y.opt?"（期权）":""} ${money(y.v)}</span>`).join("　")}</td></tr>`).join(""):'<tr><td colspan="2" class="empty">暂无</td></tr>')+`</tbody>`;
+  }
+  overview(); detail(); common();
+})();
+
+
+/* github weekly */
+(function(){
+  const G = window.GH; if(!G) return;
+  const fmt = n => n==null ? "?" : Number(n).toLocaleString("en-US");
+  const items = G.items, max = Math.max(...items.map(i=>i.week_gain));
+  document.getElementById("ghHealth").innerHTML = `<span><span class="dot" style="background:${G.health&&G.health.ok===false?"var(--bad)":"var(--ok)"}"></span><b>GitHub Trending</b> ${G.health&&G.health.ok===false?"抓取失败："+esc(G.health.error||""):"正常"} · 数据日期 ${G.fetched_at.slice(0,10)} · ${G.week}</span>`;
+  if(G.seed_note){ const n=document.getElementById("ghSeed"); n.hidden=false; n.textContent="⚠ "+G.seed_note; }
+  document.getElementById("ghSub").innerHTML = `按本周新增星标排序。榜单来自 GitHub Trending 页面（本次页面共 ${G.pool_size} 个仓库，取新增最多的前 10）。点击仓库名跳转 GitHub。`;
+  document.getElementById("ghList").innerHTML = items.map(i=>{
+    const [o,r] = i.name.split("/");
+    let chg = "";
+    if(G.has_prev){ chg = i.prev_rank==null ? '<span class="gh-chg">新上榜</span>' : (i.prev_rank>i.rank ? `<span class="gh-chg">▲ 上周第 ${i.prev_rank}</span>` : i.prev_rank<i.rank ? `<span class="gh-chg">▼ 上周第 ${i.prev_rank}</span>` : '<span class="gh-chg">持平</span>'); }
+    return `<div class="gh-row"><div class="gh-rank">${i.rank}</div>
+      <div><a class="gh-name" href="${esc(i.url)}" target="_blank" rel="noopener"><small>${esc(o)} / </small>${esc(r)}</a>
+        <div class="gh-desc">${esc(i.description||"（该仓库未填写描述）")}</div>
+        <div class="gh-meta">${i.language?`<span>● ${esc(i.language)}</span>`:""}<span>总星标 ${fmt(i.api_stars ?? i.stars)}</span><span>fork ${fmt(i.forks)}</span>${i.self_check_gain!=null?`<span>自测增量 ${fmt(i.self_check_gain)}</span>`:""}${(i.flags||[]).map(f=>`<span class="warnb">⚠ ${esc(f)}</span>`).join("")}</div></div>
+      <div><div class="gh-gain">+${fmt(i.week_gain)} ⭐${chg}</div><div class="gh-bar" style="width:${Math.max(2,i.week_gain/max*100)}%" aria-hidden="true"></div></div></div>`; }).join("");
+  const c = {}; items.forEach(i=>{ const l=i.language||"未标注"; c[l]=(c[l]||0)+1; });
+  document.getElementById("ghLangs").innerHTML = Object.entries(c).sort((a,b)=>b[1]-a[1]).map(([l,n])=>`<span><b>${esc(l)}</b> ${n}</span>`).join("");
+})();
+
+refresh(); drawFeed();
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",refresh);
+})();
+</script>
+</body>
+</html>
