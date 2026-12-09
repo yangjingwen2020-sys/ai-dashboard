@@ -1244,19 +1244,19 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-09T14:47:40Z",
+   "checked": "2026-12-09T15:02:56Z",
    "items_fetched": 1450
   },
   "deepmind": {
-   "ok": true,
-   "checked": "2026-12-09T14:47:40Z",
-   "items_fetched": 100
+   "ok": false,
+   "checked": "2026-12-09T15:02:56Z",
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   "anthropic": {
    "ok": false,
-   "checked": "2026-12-09T14:47:40Z",
+   "checked": "2026-12-09T15:02:56Z",
    "error": "parsed 0 items (source format may have changed)"
   }
  },
- "fetched_at": "2026-12-09T14:47:40Z"
+ "fetched_at": "2026-12-09T15:02:56Z"
 }
