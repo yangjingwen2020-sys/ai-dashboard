@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T13:00:00Z",
+ "generated_at": "2026-12-09T14:46:35Z",
  "source": "SEC EDGAR (data.sec.gov / www.sec.gov/Archives)",
  "institutions": [
   {
@@ -22,9 +22,7 @@
    "value_check": true,
    "status": "ok",
    "status_note": "",
-   "seed": true,
    "redirect_note": "",
-   "extra_note": "",
    "total": 304196581325,
    "n": 30,
    "prev_total": 299253556246,
@@ -213,9 +211,7 @@
    "value_check": true,
    "status": "ok",
    "status_note": "",
-   "seed": true,
    "redirect_note": "",
-   "extra_note": "",
    "total": 22985792515,
    "n": 974,
    "prev_total": 24376086530,
@@ -433,7 +429,7 @@
      "74736K101",
      118769565,
      1037470,
-     3345
+     3345.0
     ],
     [
      "SANDISK CORP",
@@ -447,7 +443,7 @@
      "49177J102",
      109656132,
      6209294,
-     1995
+     1995.0
     ],
     [
      "VISA INC",
@@ -463,7 +459,7 @@
      "78462F103",
      -1461954846,
      -1916991,
-     -36
+     -36.0
     ],
     [
      "ISHARES TR",
@@ -512,7 +508,7 @@
      "670346105",
      -110469081,
      -472595,
-     -92
+     -92.0
     ]
    ],
    "top10_option_share": 0
@@ -538,9 +534,7 @@
    "value_check": true,
    "status": "ok",
    "status_note": "",
-   "seed": true,
    "redirect_note": "",
-   "extra_note": "二季度基线使用 2026-09-02 提交的修订版（类型 RESTATEMENT，整体替换原申报）。",
    "total": 899604780240,
    "n": 13843,
    "prev_total": 875011794337,
@@ -744,7 +738,7 @@
      "464287655",
      2631312621,
      9468900,
-     60
+     60.0
     ],
     [
      "ADVANCED MICRO DEVICES INC (Call)",
@@ -809,21 +803,21 @@
      "594918104",
      -3333029360,
      -6498400,
-     -25
+     -25.0
     ],
     [
      "ISHARES TR",
      "464287200",
      -2304325475,
      -3008847,
-     -17
+     -17.0
     ],
     [
      "STATE STR SPDR S&P 500 ETF T (Call)",
      "78462F103",
      -2195535507,
      -2878900,
-     -6
+     -6.0
     ],
     [
      "TESLA INC (Call)",
@@ -862,9 +856,7 @@
    "value_check": true,
    "status": "ok",
    "status_note": "",
-   "seed": true,
    "redirect_note": "",
-   "extra_note": "",
    "total": 73424247652,
    "n": 3151,
    "prev_total": 72617871974,
@@ -1186,9 +1178,7 @@
    "value_check": true,
    "status": "ok",
    "status_note": "",
-   "seed": true,
    "redirect_note": "",
-   "extra_note": "",
    "total": 8508315961,
    "n": 263,
    "prev_total": 8143628824,
@@ -1213,7 +1203,7 @@
      "458140100",
      340250900,
      2830000,
-     4
+     4.0
     ],
     [
      "SPDR SERIES TRUST (Put)",
@@ -1385,7 +1375,7 @@
      "458140100",
      328227900,
      2730000,
-     2730
+     2730.0
     ],
     [
      "META PLATFORMS INC",
@@ -1406,7 +1396,7 @@
      "23804L103",
      68211927,
      249085,
-     2578
+     2578.0
     ],
     [
      "ARCOSA INC",
@@ -1443,7 +1433,7 @@
      "G54950103",
      -90048698,
      -189716,
-     -71
+     -71.0
     ],
     [
      "H2O AMERICA",
@@ -1464,7 +1454,7 @@
      "02079K602",
      -58199903,
      -1199998,
-     -100
+     -100.0
     ],
     [
      "ATLASSIAN CORPORATION",
@@ -1508,12 +1498,10 @@
     "0001172661-26-005426"
    ],
    "edgar_url": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/",
-   "value_check": null,
+   "value_check": true,
    "status": "ok",
    "status_note": "",
-   "seed": true,
    "redirect_note": "Pershing Square Capital Management 自 2026 年二季度起只提交 13F-NT（通知），声明持仓并入母公司 Pershing Square Inc.（CIK 2026053）的报告。下面显示的是后者的 13F。",
-   "extra_note": "二季度基线 = 原申报（2026-08-14）加一份“新增持仓”修订（2026-11-16，补报 Pershing Square Inc. 自身股份 1 笔）。",
    "total": 30796550126,
    "n": 16,
    "prev_total": 25521452281,
@@ -1708,9 +1696,7 @@
    "value_check": true,
    "status": "ok",
    "status_note": "",
-   "seed": true,
    "redirect_note": "",
-   "extra_note": "",
    "total": 20173101170,
    "n": 45,
    "prev_total": 23981506027,
@@ -1956,10 +1942,8 @@
    "edgar_url": "https://www.sec.gov/Archives/edgar/data/1649339/000164933925000007/",
    "value_check": true,
    "status": "stale",
-   "status_note": "最新一份 13F 的报告期是 2025-09-30（2025-11-03 提交），此后 EDGAR 上没有新的 13F 申报。",
-   "seed": true,
+   "status_note": "最新一份 13F 的报告期是 2025-09-30，此后 EDGAR 上没有新的 13F 申报。",
    "redirect_note": "",
-   "extra_note": "",
    "total": 1381198076,
    "n": 8,
    "prev_total": 578337040,
@@ -2129,7 +2113,7 @@
      "550021109",
      8896500,
      50000,
-     100
+     100.0
     ]
    ],
    "decreased": [],
@@ -2139,36 +2123,36 @@
  "health": {
   "berkshire": {
    "ok": true,
-   "checked": "2026-12-09"
+   "checked": "2026-12-09T14:46:35Z"
   },
   "bridgewater": {
    "ok": true,
-   "checked": "2026-12-09"
-  },
-  "soros": {
-   "ok": true,
-   "checked": "2026-12-09"
-  },
-  "tiger": {
-   "ok": true,
-   "checked": "2026-12-09"
+   "checked": "2026-12-09T14:46:35Z"
   },
   "citadel": {
    "ok": true,
-   "checked": "2026-12-09"
+   "checked": "2026-12-09T14:46:35Z"
   },
   "renaissance": {
    "ok": true,
-   "checked": "2026-12-09"
+   "checked": "2026-12-09T14:46:35Z"
+  },
+  "soros": {
+   "ok": true,
+   "checked": "2026-12-09T14:46:35Z"
   },
   "pershing": {
    "ok": true,
-   "checked": "2026-12-09"
+   "checked": "2026-12-09T14:46:35Z"
+  },
+  "tiger": {
+   "ok": true,
+   "checked": "2026-12-09T14:46:35Z"
   },
   "scion": {
    "ok": true,
-   "checked": "2026-12-09"
+   "checked": "2026-12-09T14:46:35Z"
   }
  },
- "seed_note": "首批数据由内置浏览器直接读取 SEC EDGAR 官方文件并用同一套算法计算（每家的持仓合计与申报表自带的合计一致，Pershing 二季度基线为合并计算除外）。每家只保存前 10 大持仓和各类变动最大的 8 项；部署后由 scripts/fetch_13f.py 覆盖并持续更新。"
+ "seed_note": null
 }
