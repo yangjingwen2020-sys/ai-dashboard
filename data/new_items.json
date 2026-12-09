@@ -1,13 +1,4 @@
 {
- "checked": "2026-12-09T15:26:24Z",
- "new": [
-  {
-   "lab": "anthropic",
-   "title": "Measuring model capabilities for pacing the frontier",
-   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-   "published": "2026-12-04T12:00:00Z",
-   "date_precision": "day",
-   "category": "Scaling laws"
-  }
- ]
+ "checked": "2026-12-09T15:47:49Z",
+ "new": []
 }

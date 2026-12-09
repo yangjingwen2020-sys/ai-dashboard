@@ -1233,21 +1233,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-09T15:26:24Z",
+   "checked": "2026-12-09T15:47:49Z",
    "items_fetched": 1450
   },
   "deepmind": {
-   "ok": true,
-   "checked": "2026-12-09T15:26:24Z",
-   "items_fetched": 100
+   "ok": false,
+   "checked": "2026-12-09T15:47:49Z",
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-09T15:26:24Z",
+   "checked": "2026-12-09T15:47:49Z",
    "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-09T15:26:24Z",
+ "fetched_at": "2026-12-09T15:47:49Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1268,7 +1268,7 @@
  "seed_note": null,
  "window": {
   "start": "2026-11-09T00:00:00Z",
-  "end": "2026-12-09T15:26:25Z",
+  "end": "2026-12-09T15:47:49Z",
   "feed_start": "2026-12-02T00:00:00Z"
  }
 }
