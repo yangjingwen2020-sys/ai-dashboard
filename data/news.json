@@ -1,6 +1,76 @@
 {
  "items": [
   {
+   "lab": "deepmind",
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "published": "2026-12-10T17:06:40Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "1bfd07aab8",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "published": "2026-12-10T15:00:00Z",
+   "date_precision": "time",
+   "category": "Global Affairs",
+   "id": "6038bf24f1",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "published": "2026-12-10T14:00:00Z",
+   "date_precision": "time",
+   "category": "Global Affairs",
+   "id": "26704865ba",
+   "entities": []
+  },
+  {
+   "lab": "deepmind",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "published": "2026-12-10T13:59:25Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "59e896b56e",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "published": "2026-12-09T18:00:00Z",
+   "date_precision": "time",
+   "category": "Safety and Alignment",
+   "id": "550e879ddd",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "published": "2026-12-09T16:00:00Z",
+   "date_precision": "time",
+   "category": "AI Adoption",
+   "id": "cb517d005a",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "published": "2026-12-09T09:00:00Z",
+   "date_precision": "time",
+   "category": "Global Affairs",
+   "id": "e76431827b",
+   "entities": []
+  },
+  {
    "lab": "openai",
    "title": "Scaling a coordinated response to critical vulnerabilities",
    "url": "https://openai.com/index/vulnerability-response-with-ai",
@@ -999,76 +1069,6 @@
    "category": "Startup",
    "id": "1ff74ee2cb",
    "entities": []
-  },
-  {
-   "lab": "deepmind",
-   "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-   "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-   "published": "2026-11-09T19:51:47Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "a98763b80c",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "ChatGPT Enterprise now available in AWS Marketplace",
-   "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-   "published": "2026-11-09T19:00:00Z",
-   "date_precision": "time",
-   "category": "Product",
-   "id": "9c331579e2",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-   "url": "https://openai.com/index/control-room",
-   "published": "2026-11-09T13:00:00Z",
-   "date_precision": "time",
-   "category": "Safety and Alignment",
-   "id": "f37b680abc",
-   "entities": []
-  },
-  {
-   "lab": "anthropic",
-   "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-   "published": "2026-11-09T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements",
-   "id": "796a7f7ee3",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "CodeRabbit scales agentic software development and ships 20x more",
-   "url": "https://openai.com/index/coderabbit-codex-daybreak",
-   "published": "2026-11-09T08:00:00Z",
-   "date_precision": "time",
-   "category": "Startup",
-   "id": "23b94c6976",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Kuken Industries searches 70 years of drawings in minutes",
-   "url": "https://openai.com/index/kuken",
-   "published": "2026-11-09T08:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "932fe34bad",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "How VistaPrint helps small businesses get the word out",
-   "url": "https://openai.com/ads/customers/vistaprint",
-   "published": "2026-11-09T00:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "041eb172e0",
-   "entities": []
   }
  ],
  "edges": [
@@ -1092,13 +1092,13 @@
   },
   {
    "a": "4bad5afe01",
-   "b": "0c3c8b23c6",
+   "b": "10efd2d033",
    "type": "series",
    "label": "Gemini 4"
   },
   {
-   "a": "0c3c8b23c6",
-   "b": "10efd2d033",
+   "a": "10efd2d033",
+   "b": "0c3c8b23c6",
    "type": "series",
    "label": "Gemini 4"
   },
@@ -1233,21 +1233,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-09T15:59:42Z",
-   "items_fetched": 1450
+   "checked": "2026-12-10T20:49:56Z",
+   "items_fetched": 1455
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-09T15:59:42Z",
+   "checked": "2026-12-10T20:49:56Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-09T15:59:42Z",
+   "checked": "2026-12-10T20:49:56Z",
    "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-09T15:59:42Z",
+ "fetched_at": "2026-12-10T20:49:56Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1267,8 +1267,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-09T00:00:00Z",
-  "end": "2026-12-09T15:59:43Z",
-  "feed_start": "2026-12-02T00:00:00Z"
+  "start": "2026-11-10T00:00:00Z",
+  "end": "2026-12-10T20:49:56Z",
+  "feed_start": "2026-12-03T00:00:00Z"
  }
 }
