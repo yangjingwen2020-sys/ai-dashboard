@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "lab": "openai",
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "deepmind",
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "published": "2026-12-11T14:59:34Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published": "2026-12-11T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
    "lab": "deepmind",
    "title": "Accurate, robust transcription for real-world audio",
    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
@@ -31,6 +55,30 @@
    "published": "2026-12-10T13:59:25Z",
    "date_precision": "time",
    "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "published": "2026-12-10T12:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "anthropic",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "published": "2026-12-10T12:00:00Z",
+   "date_precision": "day",
+   "category": "Announcements"
+  },
+  {
+   "lab": "openai",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "published": "2026-12-10T08:00:00Z",
+   "date_precision": "time",
+   "category": "Research"
   },
   {
    "lab": "openai",
@@ -1207,72 +1255,24 @@
    "published": "2026-10-28T09:30:00Z",
    "date_precision": "time",
    "category": ""
-  },
-  {
-   "lab": "deepmind",
-   "title": "Genie 4: A new generation of world simulation",
-   "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-   "published": "2026-10-27T16:01:38Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "anthropic",
-   "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
-   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-   "published": "2026-10-27T12:00:00Z",
-   "date_precision": "day",
-   "category": "Partnerships"
-  },
-  {
-   "lab": "anthropic",
-   "title": "Early progress on accelerating drug development with Claude",
-   "url": "https://www.anthropic.com/research/early-progress-drug-development",
-   "published": "2026-10-27T12:00:00Z",
-   "date_precision": "day",
-   "category": "Science"
-  },
-  {
-   "lab": "openai",
-   "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
-   "url": "https://openai.com/index/oracle-apps-in-chatgpt",
-   "published": "2026-10-27T07:00:00Z",
-   "date_precision": "time",
-   "category": "Company"
-  },
-  {
-   "lab": "openai",
-   "title": "How Check Point accelerates vulnerability research with Daybreak",
-   "url": "https://openai.com/index/check-point-daybreak",
-   "published": "2026-10-27T00:00:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Greptile takes bug detection beyond code review with GPT-6 Astra",
-   "url": "https://openai.com/index/greptile-code-review-codex-astra",
-   "published": "2026-10-26T22:00:00Z",
-   "date_precision": "time",
-   "category": "Startup"
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-10T20:49:56Z",
-   "items_fetched": 1455
+   "checked": "2026-12-11T21:56:13Z",
+   "items_fetched": 1459
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-10T20:49:56Z",
+   "checked": "2026-12-11T21:56:13Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-10T20:49:56Z",
+   "checked": "2026-12-11T21:56:13Z",
    "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-10T20:49:56Z"
+ "fetched_at": "2026-12-11T21:56:13Z"
 }

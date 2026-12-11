@@ -1,61 +1,53 @@
 {
- "checked": "2026-12-10T20:49:56Z",
+ "checked": "2026-12-11T21:56:13Z",
  "new": [
   {
    "lab": "openai",
-   "title": "Investing in San Francisco",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "published": "2026-12-10T15:00:00Z",
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00Z",
    "date_precision": "time",
-   "category": "Global Affairs"
+   "category": "Product"
   },
   {
    "lab": "openai",
-   "title": "Honoring human rights defenders",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "published": "2026-12-10T14:00:00Z",
-   "date_precision": "time",
-   "category": "Global Affairs"
-  },
-  {
-   "lab": "openai",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "published": "2026-12-09T18:00:00Z",
-   "date_precision": "time",
-   "category": "Safety and Alignment"
-  },
-  {
-   "lab": "openai",
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "published": "2026-12-09T16:00:00Z",
-   "date_precision": "time",
-   "category": "AI Adoption"
-  },
-  {
-   "lab": "openai",
-   "title": "How much water and electricity does AI use?",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "published": "2026-12-09T09:00:00Z",
-   "date_precision": "time",
-   "category": "Global Affairs"
-  },
-  {
-   "lab": "deepmind",
-   "title": "Accurate, robust transcription for real-world audio",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "published": "2026-12-10T17:06:40Z",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published": "2026-12-11T00:00:00Z",
    "date_precision": "time",
    "category": ""
   },
   {
-   "lab": "deepmind",
-   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "published": "2026-12-10T13:59:25Z",
+   "lab": "openai",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "published": "2026-12-10T12:00:00Z",
    "date_precision": "time",
    "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "published": "2026-12-10T08:00:00Z",
+   "date_precision": "time",
+   "category": "Research"
+  },
+  {
+   "lab": "deepmind",
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "published": "2026-12-11T14:59:34Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "anthropic",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "published": "2026-12-10T12:00:00Z",
+   "date_precision": "day",
+   "category": "Announcements"
   }
  ]
 }

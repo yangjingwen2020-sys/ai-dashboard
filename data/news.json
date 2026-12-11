@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "lab": "openai",
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00Z",
+   "date_precision": "time",
+   "category": "Product",
+   "id": "a0beaac744",
+   "entities": []
+  },
+  {
+   "lab": "deepmind",
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "published": "2026-12-11T14:59:34Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "34019ad799",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published": "2026-12-11T00:00:00Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "e9e709dd79",
+   "entities": []
+  },
+  {
    "lab": "deepmind",
    "title": "Accurate, robust transcription for real-world audio",
    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
@@ -38,6 +68,36 @@
    "date_precision": "time",
    "category": "",
    "id": "59e896b56e",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "published": "2026-12-10T12:00:00Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "869e6acd58",
+   "entities": []
+  },
+  {
+   "lab": "anthropic",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "published": "2026-12-10T12:00:00Z",
+   "date_precision": "day",
+   "category": "Announcements",
+   "id": "27d1cb96a5",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "published": "2026-12-10T08:00:00Z",
+   "date_precision": "time",
+   "category": "Research",
+   "id": "f21ee4ef23",
    "entities": []
   },
   {
@@ -965,110 +1025,6 @@
    "category": "",
    "id": "8c999d6885",
    "entities": []
-  },
-  {
-   "lab": "deepmind",
-   "title": "Gemini 4 Carbon is now available",
-   "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-   "published": "2026-11-10T16:03:47Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "0b2e1c02de",
-   "entities": [
-    "Gemini 4"
-   ]
-  },
-  {
-   "lab": "deepmind",
-   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-   "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-   "published": "2026-11-10T12:02:28Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "428ac4b42c",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Helping caregivers use AI in everyday life",
-   "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-   "published": "2026-11-10T12:00:00Z",
-   "date_precision": "time",
-   "category": "Company",
-   "id": "46ecb159c1",
-   "entities": []
-  },
-  {
-   "lab": "anthropic",
-   "title": "Anthropic launches roadshow for proposed initial public offering",
-   "url": "https://www.anthropic.com/news/roadshow-launch",
-   "published": "2026-11-10T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements",
-   "id": "85a32fe124",
-   "entities": [
-    "Anthropic IPO"
-   ]
-  },
-  {
-   "lab": "deepmind",
-   "title": "Opening the datasets behind our AI weather models",
-   "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-   "published": "2026-11-10T11:13:04Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "51d2fad240",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Introducing Businesses in ChatGPT",
-   "url": "https://openai.com/index/introducing-businesses-chatgpt",
-   "published": "2026-11-10T10:00:00Z",
-   "date_precision": "time",
-   "category": "Product",
-   "id": "5ca4dc7b6d",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Closing the AI guidance gap in education",
-   "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-   "published": "2026-11-10T09:00:00Z",
-   "date_precision": "time",
-   "category": "Company",
-   "id": "01a8528fa1",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-   "url": "https://openai.com/index/singapore-airlines-travel-work",
-   "published": "2026-11-10T08:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "4e3e5904c8",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Work at the Frontier: AI’s effect on freelance work",
-   "url": "https://openai.com/index/ai-effect-on-freelance-work",
-   "published": "2026-11-10T07:00:00Z",
-   "date_precision": "time",
-   "category": "Company",
-   "id": "3588ceed41",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-   "url": "https://openai.com/index/cogent-security",
-   "published": "2026-11-10T00:00:00Z",
-   "date_precision": "time",
-   "category": "Startup",
-   "id": "1ff74ee2cb",
-   "entities": []
   }
  ],
  "edges": [
@@ -1083,12 +1039,6 @@
    "b": "97eeb16efc",
    "type": "same_event",
    "label": "同一事件（标题相似度 1.00）"
-  },
-  {
-   "a": "0b2e1c02de",
-   "b": "4bad5afe01",
-   "type": "series",
-   "label": "Gemini 4"
   },
   {
    "a": "4bad5afe01",
@@ -1107,12 +1057,6 @@
    "b": "64c64f6e04",
    "type": "series",
    "label": "Google Antigravity"
-  },
-  {
-   "a": "85a32fe124",
-   "b": "909b75797c",
-   "type": "series",
-   "label": "Anthropic IPO"
   },
   {
    "a": "909b75797c",
@@ -1206,7 +1150,6 @@
   },
   {
    "ids": [
-    "85a32fe124",
     "909b75797c",
     "9afed0143c"
    ],
@@ -1218,7 +1161,6 @@
   },
   {
    "ids": [
-    "0b2e1c02de",
     "4bad5afe01",
     "0c3c8b23c6",
     "10efd2d033"
@@ -1233,21 +1175,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-10T20:49:56Z",
-   "items_fetched": 1455
+   "checked": "2026-12-11T21:56:13Z",
+   "items_fetched": 1459
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-10T20:49:56Z",
+   "checked": "2026-12-11T21:56:13Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-10T20:49:56Z",
+   "checked": "2026-12-11T21:56:13Z",
    "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-10T20:49:56Z",
+ "fetched_at": "2026-12-11T21:56:13Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1267,8 +1209,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-10T00:00:00Z",
-  "end": "2026-12-10T20:49:56Z",
-  "feed_start": "2026-12-03T00:00:00Z"
+  "start": "2026-11-11T00:00:00Z",
+  "end": "2026-12-11T21:56:17Z",
+  "feed_start": "2026-12-04T00:00:00Z"
  }
 }
