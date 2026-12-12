@@ -660,7 +660,7 @@
   },
   {
    "lab": "openai",
-   "title": "The Silent Consensus",
+   "title": "The silent consensus",
    "url": "https://openai.com/index/the-silent-consensus",
    "published": "2026-11-18T10:00:00Z",
    "date_precision": "time",
@@ -995,36 +995,6 @@
    "category": "",
    "id": "f28f90d289",
    "entities": []
-  },
-  {
-   "lab": "deepmind",
-   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "published": "2026-11-11T15:00:15Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "5b916f1bea",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "ChatGPT Plus for veterans and servicemembers",
-   "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-   "published": "2026-11-11T08:00:00Z",
-   "date_precision": "time",
-   "category": "Company",
-   "id": "80b38ea7da",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-   "url": "https://openai.com/index/jiostar-vijay-seshadri",
-   "published": "2026-11-11T00:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "8c999d6885",
-   "entities": []
   }
  ],
  "edges": [
@@ -1175,21 +1145,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-11T21:56:13Z",
+   "checked": "2026-12-12T20:42:10Z",
    "items_fetched": 1459
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-11T21:56:13Z",
+   "checked": "2026-12-12T20:42:10Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-11T21:56:13Z",
+   "checked": "2026-12-12T20:42:10Z",
    "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-11T21:56:13Z",
+ "fetched_at": "2026-12-12T20:42:10Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1209,8 +1179,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-11T00:00:00Z",
-  "end": "2026-12-11T21:56:17Z",
-  "feed_start": "2026-12-04T00:00:00Z"
+  "start": "2026-11-12T00:00:00Z",
+  "end": "2026-12-12T20:42:15Z",
+  "feed_start": "2026-12-05T00:00:00Z"
  }
 }
