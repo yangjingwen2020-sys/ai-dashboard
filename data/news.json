@@ -919,82 +919,6 @@
    "category": "",
    "id": "d1318183fe",
    "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-   "url": "https://openai.com/business/customer-stories/amplitude",
-   "published": "2026-11-12T20:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "5b0f73df89",
-   "entities": []
-  },
-  {
-   "lab": "deepmind",
-   "title": "Introducing Gemini 4 Hydrogen",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-   "published": "2026-11-12T18:00:50Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "4bad5afe01",
-   "entities": [
-    "Gemini 4"
-   ]
-  },
-  {
-   "lab": "openai",
-   "title": "Gondola doubles revenue as its team builds more with Codex",
-   "url": "https://openai.com/business/customer-stories/gondola",
-   "published": "2026-11-12T12:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "90d7922370",
-   "entities": [
-    "Codex"
-   ]
-  },
-  {
-   "lab": "openai",
-   "title": "Holiday Extras is rethinking what it can build with Codex",
-   "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-   "published": "2026-11-12T09:30:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "0990939c7d",
-   "entities": [
-    "Codex"
-   ]
-  },
-  {
-   "lab": "openai",
-   "title": "Supporting research on AI and children’s safety",
-   "url": "https://openai.com/index/children-first-declaration",
-   "published": "2026-11-12T00:00:00Z",
-   "date_precision": "time",
-   "category": "Global Affairs",
-   "id": "b06379671e",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "ChatGPT Ads increases its market presence in 44 countries",
-   "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-   "published": "2026-11-12T00:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "a045ec708b",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Gilbert + Tobin rethinks the business of law with AI",
-   "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-   "published": "2026-11-12T00:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "f28f90d289",
-   "entities": []
   }
  ],
  "edges": [
@@ -1011,14 +935,8 @@
    "label": "同一事件（标题相似度 1.00）"
   },
   {
-   "a": "4bad5afe01",
+   "a": "0c3c8b23c6",
    "b": "10efd2d033",
-   "type": "series",
-   "label": "Gemini 4"
-  },
-  {
-   "a": "10efd2d033",
-   "b": "0c3c8b23c6",
    "type": "series",
    "label": "Gemini 4"
   },
@@ -1039,18 +957,6 @@
    "b": "819f28e69b",
    "type": "series",
    "label": "密码学联合声明"
-  },
-  {
-   "a": "0990939c7d",
-   "b": "90d7922370",
-   "type": "series",
-   "label": "Codex"
-  },
-  {
-   "a": "90d7922370",
-   "b": "53f2a14376",
-   "type": "series",
-   "label": "Codex"
   },
   {
    "a": "53f2a14376",
@@ -1080,8 +986,6 @@
  "clusters": [
   {
    "ids": [
-    "0990939c7d",
-    "90d7922370",
     "53f2a14376",
     "e29ac258c0",
     "99b93f3e10",
@@ -1131,7 +1035,6 @@
   },
   {
    "ids": [
-    "4bad5afe01",
     "0c3c8b23c6",
     "10efd2d033"
    ],
@@ -1145,21 +1048,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-12T20:42:10Z",
+   "checked": "2026-12-13T19:53:08Z",
    "items_fetched": 1459
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-12T20:42:10Z",
+   "checked": "2026-12-13T19:53:08Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-12T20:42:10Z",
+   "checked": "2026-12-13T19:53:08Z",
    "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-12T20:42:10Z",
+ "fetched_at": "2026-12-13T19:53:08Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1179,8 +1082,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-12T00:00:00Z",
-  "end": "2026-12-12T20:42:15Z",
-  "feed_start": "2026-12-05T00:00:00Z"
+  "start": "2026-11-13T00:00:00Z",
+  "end": "2026-12-13T19:53:08Z",
+  "feed_start": "2026-12-06T00:00:00Z"
  }
 }

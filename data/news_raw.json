@@ -1175,56 +1175,24 @@
    "published": "2026-10-30T00:00:00Z",
    "date_precision": "time",
    "category": "Company"
-  },
-  {
-   "lab": "openai",
-   "title": "An updated Model Spec for more capable and beneficial AI",
-   "url": "https://openai.com/index/updated-model-spec",
-   "published": "2026-10-29T17:00:00Z",
-   "date_precision": "time",
-   "category": "Safety and Alignment"
-  },
-  {
-   "lab": "openai",
-   "title": "How we detect frontier model misalignment",
-   "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-   "published": "2026-10-29T09:00:00Z",
-   "date_precision": "time",
-   "category": "Security"
-  },
-  {
-   "lab": "openai",
-   "title": "How Ropes & Gray is developing AI for transactional diligence",
-   "url": "https://openai.com/index/ropes-gray-ai-diligence",
-   "published": "2026-10-29T07:00:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
-   "url": "https://openai.com/index/credit-saison",
-   "published": "2026-10-29T00:00:00Z",
-   "date_precision": "time",
-   "category": ""
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-12T20:42:10Z",
+   "checked": "2026-12-13T19:53:08Z",
    "items_fetched": 1459
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-12T20:42:10Z",
+   "checked": "2026-12-13T19:53:08Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-12T20:42:10Z",
+   "checked": "2026-12-13T19:53:08Z",
    "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-12T20:42:10Z"
+ "fetched_at": "2026-12-13T19:53:08Z"
 }
