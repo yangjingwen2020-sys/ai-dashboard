@@ -2,6 +2,38 @@
  "items": [
   {
    "lab": "openai",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "published": "2026-12-14T20:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "published": "2026-12-14T18:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "published": "2026-12-14T18:00:00Z",
+   "date_precision": "time",
+   "category": "Intelligence Age"
+  },
+  {
+   "lab": "openai",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published": "2026-12-14T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
    "title": "Introducing GPT‑6.3 Astra",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "published": "2026-12-11T19:00:00Z",
@@ -1143,56 +1175,24 @@
    "published": "2026-11-02T00:00:00Z",
    "date_precision": "time",
    "category": "Startup"
-  },
-  {
-   "lab": "deepmind",
-   "title": "Speeding up planning decisions with AI",
-   "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-   "published": "2026-10-30T14:18:30Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Making it easier for websites to express AI training preferences",
-   "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-   "published": "2026-10-30T09:30:00Z",
-   "date_precision": "time",
-   "category": "Company"
-  },
-  {
-   "lab": "openai",
-   "title": "Community safety report and new protections for teens",
-   "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-   "published": "2026-10-30T09:00:00Z",
-   "date_precision": "time",
-   "category": "Safety and Alignment"
-  },
-  {
-   "lab": "openai",
-   "title": "Fair use benefits everyone",
-   "url": "https://openai.com/index/fair-use-benefits-everyone",
-   "published": "2026-10-30T00:00:00Z",
-   "date_precision": "time",
-   "category": "Company"
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-13T19:53:08Z",
-   "items_fetched": 1459
+   "checked": "2026-12-14T22:28:21Z",
+   "items_fetched": 1463
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-13T19:53:08Z",
+   "checked": "2026-12-14T22:28:21Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-13T19:53:08Z",
+   "checked": "2026-12-14T22:28:21Z",
    "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-13T19:53:08Z"
+ "fetched_at": "2026-12-14T22:28:21Z"
 }

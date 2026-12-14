@@ -2,6 +2,48 @@
  "items": [
   {
    "lab": "openai",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "published": "2026-12-14T20:00:00Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "596894ac2d",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "published": "2026-12-14T18:00:00Z",
+   "date_precision": "time",
+   "category": "Product",
+   "id": "250fe17bbc",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "published": "2026-12-14T18:00:00Z",
+   "date_precision": "time",
+   "category": "Intelligence Age",
+   "id": "6b47347d51",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published": "2026-12-14T00:00:00Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "9c6dcac455",
+   "entities": [
+    "Codex"
+   ]
+  },
+  {
+   "lab": "openai",
    "title": "Introducing GPT‑6.3 Astra",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "published": "2026-12-11T19:00:00Z",
@@ -899,26 +941,6 @@
    "category": "Science",
    "id": "4b0fc5b701",
    "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Introducing ChatGPT Wallet",
-   "url": "https://openai.com/index/introducing-chatgpt-wallet",
-   "published": "2026-11-13T15:00:00Z",
-   "date_precision": "time",
-   "category": "Product",
-   "id": "5bf4951adb",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-   "url": "https://openai.com/business/customer-stories/shield",
-   "published": "2026-11-13T08:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "d1318183fe",
-   "entities": []
   }
  ],
  "edges": [
@@ -981,6 +1003,12 @@
    "b": "cc87b25e86",
    "type": "series",
    "label": "Codex"
+  },
+  {
+   "a": "cc87b25e86",
+   "b": "9c6dcac455",
+   "type": "series",
+   "label": "Codex"
   }
  ],
  "clusters": [
@@ -990,7 +1018,8 @@
     "e29ac258c0",
     "99b93f3e10",
     "6c7d117aaa",
-    "cc87b25e86"
+    "cc87b25e86",
+    "9c6dcac455"
    ],
    "topics": [
     "Codex"
@@ -1048,21 +1077,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-13T19:53:08Z",
-   "items_fetched": 1459
+   "checked": "2026-12-14T22:28:21Z",
+   "items_fetched": 1463
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-13T19:53:08Z",
+   "checked": "2026-12-14T22:28:21Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-13T19:53:08Z",
+   "checked": "2026-12-14T22:28:21Z",
    "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-13T19:53:08Z",
+ "fetched_at": "2026-12-14T22:28:21Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1082,8 +1111,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-13T00:00:00Z",
-  "end": "2026-12-13T19:53:08Z",
-  "feed_start": "2026-12-06T00:00:00Z"
+  "start": "2026-11-14T00:00:00Z",
+  "end": "2026-12-14T22:28:26Z",
+  "feed_start": "2026-12-07T00:00:00Z"
  }
 }

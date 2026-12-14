@@ -1,4 +1,37 @@
 {
- "checked": "2026-12-13T19:53:08Z",
- "new": []
+ "checked": "2026-12-14T22:28:21Z",
+ "new": [
+  {
+   "lab": "openai",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "published": "2026-12-14T20:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "published": "2026-12-14T18:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "published": "2026-12-14T18:00:00Z",
+   "date_precision": "time",
+   "category": "Intelligence Age"
+  },
+  {
+   "lab": "openai",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published": "2026-12-14T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  }
+ ]
 }
