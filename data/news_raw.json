@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "lab": "anthropic",
+   "title": "Advancing the Model Hardware Standard with Arm",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "published": "2026-12-16T12:00:00Z",
+   "date_precision": "day",
+   "category": "Announcements"
+  },
+  {
+   "lab": "openai",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "published": "2026-12-16T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
    "lab": "deepmind",
    "title": "Lyria 4: Evolving music generation into co-production",
    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -1276,19 +1292,19 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-16T01:06:23Z",
-   "items_fetched": 1470
+   "checked": "2026-12-16T15:56:29Z",
+   "items_fetched": 1471
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-16T01:06:23Z",
+   "checked": "2026-12-16T15:56:29Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-16T01:06:23Z",
+   "checked": "2026-12-16T15:56:29Z",
    "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-16T01:06:23Z"
+ "fetched_at": "2026-12-16T15:56:29Z"
 }

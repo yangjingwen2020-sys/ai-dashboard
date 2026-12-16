@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "lab": "anthropic",
+   "title": "Advancing the Model Hardware Standard with Arm",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "published": "2026-12-16T12:00:00Z",
+   "date_precision": "day",
+   "category": "Announcements",
+   "id": "03613f4dee",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "published": "2026-12-16T00:00:00Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "bab42aca15",
+   "entities": []
+  },
+  {
    "lab": "deepmind",
    "title": "Lyria 4: Evolving music generation into co-production",
    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -1063,13 +1083,13 @@
    "label": "同一事件（标题相似度 1.00）"
   },
   {
-   "a": "10efd2d033",
-   "b": "0c3c8b23c6",
+   "a": "0c3c8b23c6",
+   "b": "10efd2d033",
    "type": "series",
    "label": "Gemini 4"
   },
   {
-   "a": "0c3c8b23c6",
+   "a": "10efd2d033",
    "b": "c082269cff",
    "type": "series",
    "label": "Gemini 4"
@@ -1124,13 +1144,13 @@
   },
   {
    "a": "e7d1442e16",
-   "b": "9c6dcac455",
+   "b": "b14c2b6f42",
    "type": "series",
    "label": "Codex"
   },
   {
-   "a": "9c6dcac455",
-   "b": "b14c2b6f42",
+   "a": "b14c2b6f42",
+   "b": "9c6dcac455",
    "type": "series",
    "label": "Codex"
   }
@@ -1204,21 +1224,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-16T01:06:23Z",
-   "items_fetched": 1470
+   "checked": "2026-12-16T15:56:29Z",
+   "items_fetched": 1471
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-16T01:06:23Z",
+   "checked": "2026-12-16T15:56:29Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-16T01:06:23Z",
+   "checked": "2026-12-16T15:56:29Z",
    "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-16T01:06:23Z",
+ "fetched_at": "2026-12-16T15:56:29Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1239,7 +1259,7 @@
  "seed_note": null,
  "window": {
   "start": "2026-11-16T00:00:00Z",
-  "end": "2026-12-16T01:06:24Z",
+  "end": "2026-12-16T15:56:30Z",
   "feed_start": "2026-12-09T00:00:00Z"
  }
 }
