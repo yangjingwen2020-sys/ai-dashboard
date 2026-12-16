@@ -1,6 +1,98 @@
 {
  "items": [
   {
+   "lab": "deepmind",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "published": "2026-12-15T18:01:30Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "c89a305ded",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "published": "2026-12-15T18:00:00Z",
+   "date_precision": "time",
+   "category": "Intelligence Age",
+   "id": "3234257a61",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published": "2026-12-15T18:00:00Z",
+   "date_precision": "time",
+   "category": "Research",
+   "id": "4474ad40f1",
+   "entities": []
+  },
+  {
+   "lab": "deepmind",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "published": "2026-12-15T17:53:30Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "c082269cff",
+   "entities": [
+    "Gemini 4"
+   ]
+  },
+  {
+   "lab": "anthropic",
+   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "published": "2026-12-15T12:00:00Z",
+   "date_precision": "day",
+   "category": "Security",
+   "id": "12a1b36de7",
+   "entities": []
+  },
+  {
+   "lab": "anthropic",
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "published": "2026-12-15T12:00:00Z",
+   "date_precision": "day",
+   "category": "Policy",
+   "id": "497001d711",
+   "entities": []
+  },
+  {
+   "lab": "deepmind",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "published": "2026-12-15T09:55:26Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "ff2380d1c0",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "published": "2026-12-15T08:00:00Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "b998739adf",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "published": "2026-12-15T06:00:00Z",
+   "date_precision": "time",
+   "category": "Company",
+   "id": "6276ecf027",
+   "entities": []
+  },
+  {
    "lab": "openai",
    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
    "url": "https://openai.com/index/norad-tracks-santa-2026",
@@ -32,12 +124,46 @@
   },
   {
    "lab": "openai",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "published": "2026-12-14T12:00:00Z",
+   "date_precision": "time",
+   "category": "Company",
+   "id": "763f7b94f1",
+   "entities": []
+  },
+  {
+   "lab": "openai",
    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
    "published": "2026-12-14T00:00:00Z",
    "date_precision": "time",
    "category": "",
    "id": "9c6dcac455",
+   "entities": [
+    "Codex"
+   ]
+  },
+  {
+   "lab": "openai",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "published": "2026-12-14T00:00:00Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "e7d1442e16",
+   "entities": [
+    "Codex"
+   ]
+  },
+  {
+   "lab": "openai",
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "published": "2026-12-14T00:00:00Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "b14c2b6f42",
    "entities": [
     "Codex"
    ]
@@ -921,26 +1047,6 @@
    "category": "",
    "id": "3899b6e8ee",
    "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "A step toward defining the Standard Model on a lattice",
-   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-   "published": "2026-11-15T22:00:01Z",
-   "date_precision": "time",
-   "category": "Science",
-   "id": "87d7014c15",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Our new blog for science",
-   "url": "https://openai.com/index/our-new-blog-for-science",
-   "published": "2026-11-15T22:00:00Z",
-   "date_precision": "time",
-   "category": "Science",
-   "id": "4b0fc5b701",
-   "entities": []
   }
  ],
  "edges": [
@@ -957,8 +1063,14 @@
    "label": "同一事件（标题相似度 1.00）"
   },
   {
+   "a": "10efd2d033",
+   "b": "0c3c8b23c6",
+   "type": "series",
+   "label": "Gemini 4"
+  },
+  {
    "a": "0c3c8b23c6",
-   "b": "10efd2d033",
+   "b": "c082269cff",
    "type": "series",
    "label": "Gemini 4"
   },
@@ -1006,7 +1118,19 @@
   },
   {
    "a": "cc87b25e86",
+   "b": "e7d1442e16",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "e7d1442e16",
    "b": "9c6dcac455",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "9c6dcac455",
+   "b": "b14c2b6f42",
    "type": "series",
    "label": "Codex"
   }
@@ -1014,12 +1138,26 @@
  "clusters": [
   {
    "ids": [
+    "0c3c8b23c6",
+    "10efd2d033",
+    "c082269cff"
+   ],
+   "topics": [
+    "Gemini 4"
+   ],
+   "cross_lab": false,
+   "same_event": false
+  },
+  {
+   "ids": [
     "53f2a14376",
     "e29ac258c0",
     "99b93f3e10",
     "6c7d117aaa",
     "cc87b25e86",
-    "9c6dcac455"
+    "9c6dcac455",
+    "e7d1442e16",
+    "b14c2b6f42"
    ],
    "topics": [
     "Codex"
@@ -1061,37 +1199,26 @@
    ],
    "cross_lab": false,
    "same_event": false
-  },
-  {
-   "ids": [
-    "0c3c8b23c6",
-    "10efd2d033"
-   ],
-   "topics": [
-    "Gemini 4"
-   ],
-   "cross_lab": false,
-   "same_event": false
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-14T22:28:21Z",
-   "items_fetched": 1463
+   "checked": "2026-12-16T01:06:23Z",
+   "items_fetched": 1470
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-14T22:28:21Z",
+   "checked": "2026-12-16T01:06:23Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-14T22:28:21Z",
+   "checked": "2026-12-16T01:06:23Z",
    "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-14T22:28:21Z",
+ "fetched_at": "2026-12-16T01:06:23Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1111,8 +1238,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-14T00:00:00Z",
-  "end": "2026-12-14T22:28:26Z",
-  "feed_start": "2026-12-07T00:00:00Z"
+  "start": "2026-11-16T00:00:00Z",
+  "end": "2026-12-16T01:06:24Z",
+  "feed_start": "2026-12-09T00:00:00Z"
  }
 }
