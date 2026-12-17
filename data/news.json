@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "lab": "openai",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "published": "2026-12-17T00:00:00Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "3bf7f4bcff",
+   "entities": []
+  },
+  {
+   "lab": "deepmind",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "published": "2026-12-16T20:03:38Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "1b0d3f6ab7",
+   "entities": []
+  },
+  {
+   "lab": "deepmind",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "published": "2026-12-16T16:00:35Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "486cd75f8f",
+   "entities": []
+  },
+  {
    "lab": "anthropic",
    "title": "Advancing the Model Hardware Standard with Arm",
    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
@@ -18,6 +48,16 @@
    "date_precision": "time",
    "category": "",
    "id": "bab42aca15",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "published": "2026-12-16T00:00:00Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "4c652b4198",
    "entities": []
   },
   {
@@ -259,16 +299,6 @@
    "entities": []
   },
   {
-   "lab": "openai",
-   "title": "Additional privacy information for Australian users",
-   "url": "https://openai.com/policies/au-privacy-information",
-   "published": "2026-12-10T12:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "869e6acd58",
-   "entities": []
-  },
-  {
    "lab": "anthropic",
    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
    "url": "https://www.anthropic.com/news/risk-report-updates",
@@ -276,6 +306,16 @@
    "date_precision": "day",
    "category": "Announcements",
    "id": "27d1cb96a5",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "published": "2026-12-10T12:00:00Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "869e6acd58",
    "entities": []
   },
   {
@@ -967,106 +1007,6 @@
    "category": "Company",
    "id": "0604bc2b50",
    "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Broadening access to AI for scientists",
-   "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-   "published": "2026-11-16T17:00:00Z",
-   "date_precision": "time",
-   "category": "Research",
-   "id": "f26f2a4dfd",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-   "url": "https://openai.com/index/strengthening-online-child-safety",
-   "published": "2026-11-16T17:00:00Z",
-   "date_precision": "time",
-   "category": "Safety and Alignment",
-   "id": "b1c71d0787",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Science at the Frontier: How scientists use ChatGPT",
-   "url": "https://openai.com/index/science-at-the-frontier",
-   "published": "2026-11-16T12:00:00Z",
-   "date_precision": "time",
-   "category": "Research",
-   "id": "f891bd93f3",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "How Revolut raises ambition without lowering the bar",
-   "url": "https://openai.com/business/customer-stories/revolut",
-   "published": "2026-11-16T09:30:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "f054a54f82",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-   "url": "https://openai.com/index/lvmh-media-division-partnership",
-   "published": "2026-11-16T09:00:00Z",
-   "date_precision": "time",
-   "category": "Company",
-   "id": "91e58e2ea9",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Our first phase of embedded assessments",
-   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-   "published": "2026-11-16T08:00:00Z",
-   "date_precision": "time",
-   "category": "Safety and Alignment",
-   "id": "ebd9eb9496",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "More ways to move care forward with ChatGPT for Healthcare",
-   "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-   "published": "2026-11-16T06:00:00Z",
-   "date_precision": "time",
-   "category": "Product",
-   "id": "cfcc7acb02",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Advancing computer-use agents for healthcare teams",
-   "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-   "published": "2026-11-16T06:00:00Z",
-   "date_precision": "time",
-   "category": "Product",
-   "id": "b0ded74e06",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "The King’s Trust and OpenAI launch £1m partnership",
-   "url": "https://openai.com/index/the-kings-trust-and-openai",
-   "published": "2026-11-16T00:00:00Z",
-   "date_precision": "time",
-   "category": "Global Affairs",
-   "id": "e3915f7e4c",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "At Holiday Extras, dots get to work before anyone asks",
-   "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-   "published": "2026-11-16T00:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "3899b6e8ee",
-   "entities": []
   }
  ],
  "edges": [
@@ -1138,6 +1078,12 @@
   },
   {
    "a": "cc87b25e86",
+   "b": "9c6dcac455",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "9c6dcac455",
    "b": "e7d1442e16",
    "type": "series",
    "label": "Codex"
@@ -1145,12 +1091,6 @@
   {
    "a": "e7d1442e16",
    "b": "b14c2b6f42",
-   "type": "series",
-   "label": "Codex"
-  },
-  {
-   "a": "b14c2b6f42",
-   "b": "9c6dcac455",
    "type": "series",
    "label": "Codex"
   }
@@ -1224,21 +1164,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-16T15:56:29Z",
-   "items_fetched": 1471
+   "checked": "2026-12-17T11:38:53Z",
+   "items_fetched": 1473
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-16T15:56:29Z",
+   "checked": "2026-12-17T11:38:53Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-16T15:56:29Z",
+   "checked": "2026-12-17T11:38:53Z",
    "items_fetched": 32
   }
  },
- "fetched_at": "2026-12-16T15:56:29Z",
+ "fetched_at": "2026-12-17T11:38:53Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1258,8 +1198,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-16T00:00:00Z",
-  "end": "2026-12-16T15:56:30Z",
-  "feed_start": "2026-12-09T00:00:00Z"
+  "start": "2026-11-17T00:00:00Z",
+  "end": "2026-12-17T11:38:58Z",
+  "feed_start": "2026-12-10T00:00:00Z"
  }
 }
