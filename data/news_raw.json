@@ -2,6 +2,22 @@
  "items": [
   {
    "lab": "openai",
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report",
+   "published": "2026-12-17T17:00:00Z",
+   "date_precision": "time",
+   "category": "Global Affairs"
+  },
+  {
+   "lab": "anthropic",
+   "title": "Introducing Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "published": "2026-12-17T12:00:00Z",
+   "date_precision": "day",
+   "category": "Science"
+  },
+  {
+   "lab": "openai",
    "title": "PerfectTed is making AI everyone’s advantage",
    "url": "https://openai.com/business/customer-stories/perfectted",
    "published": "2026-12-17T00:00:00Z",
@@ -233,20 +249,20 @@
    "category": ""
   },
   {
-   "lab": "anthropic",
-   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "published": "2026-12-10T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements"
-  },
-  {
    "lab": "openai",
    "title": "Additional privacy information for Australian users",
    "url": "https://openai.com/policies/au-privacy-information",
    "published": "2026-12-10T12:00:00Z",
    "date_precision": "time",
    "category": ""
+  },
+  {
+   "lab": "anthropic",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "published": "2026-12-10T12:00:00Z",
+   "date_precision": "day",
+   "category": "Announcements"
   },
   {
    "lab": "openai",
@@ -985,20 +1001,20 @@
    "category": ""
   },
   {
-   "lab": "anthropic",
-   "title": "Anthropic launches roadshow for proposed initial public offering",
-   "url": "https://www.anthropic.com/news/roadshow-launch",
-   "published": "2026-11-10T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements"
-  },
-  {
    "lab": "openai",
    "title": "Helping caregivers use AI in everyday life",
    "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
    "published": "2026-11-10T12:00:00Z",
    "date_precision": "time",
    "category": "Company"
+  },
+  {
+   "lab": "anthropic",
+   "title": "Anthropic launches roadshow for proposed initial public offering",
+   "url": "https://www.anthropic.com/news/roadshow-launch",
+   "published": "2026-11-10T12:00:00Z",
+   "date_precision": "day",
+   "category": "Announcements"
   },
   {
    "lab": "deepmind",
@@ -1239,80 +1255,24 @@
    "published": "2026-11-03T12:00:00Z",
    "date_precision": "time",
    "category": "Research"
-  },
-  {
-   "lab": "openai",
-   "title": "How Cisco defends at machine speed with OpenAI",
-   "url": "https://openai.com/index/cisco-cyber",
-   "published": "2026-11-03T08:00:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Heimstaden is changing residential real estate management with AI",
-   "url": "https://openai.com/index/heimstaden",
-   "published": "2026-11-03T08:00:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-   "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-   "published": "2026-11-03T00:00:00Z",
-   "date_precision": "time",
-   "category": "Company"
-  },
-  {
-   "lab": "openai",
-   "title": "Preparing our next security sprint to harden OpenAI",
-   "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-   "published": "2026-11-02T18:00:00Z",
-   "date_precision": "time",
-   "category": "Security"
-  },
-  {
-   "lab": "openai",
-   "title": "Rewarding defenders with bigger bug bounties",
-   "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-   "published": "2026-11-02T18:00:00Z",
-   "date_precision": "time",
-   "category": "Security"
-  },
-  {
-   "lab": "openai",
-   "title": "Scaling Git at OpenAI",
-   "url": "https://openai.com/index/scaling-git-at-openai",
-   "published": "2026-11-02T15:30:00Z",
-   "date_precision": "time",
-   "category": "Engineering"
-  },
-  {
-   "lab": "openai",
-   "title": "Introducing the Grid Protectors Program",
-   "url": "https://openai.com/index/grid-protectors-program",
-   "published": "2026-11-02T15:00:00Z",
-   "date_precision": "time",
-   "category": "Global Affairs"
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-17T11:38:53Z",
-   "items_fetched": 1473
+   "checked": "2026-12-18T11:15:17Z",
+   "items_fetched": 1474
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-17T11:38:53Z",
+   "checked": "2026-12-18T11:15:17Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-17T11:38:53Z",
-   "items_fetched": 32
+   "checked": "2026-12-18T11:15:17Z",
+   "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-17T11:38:53Z"
+ "fetched_at": "2026-12-18T11:15:17Z"
 }

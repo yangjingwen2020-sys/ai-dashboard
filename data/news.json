@@ -2,6 +2,26 @@
  "items": [
   {
    "lab": "openai",
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report",
+   "published": "2026-12-17T17:00:00Z",
+   "date_precision": "time",
+   "category": "Global Affairs",
+   "id": "7379159793",
+   "entities": []
+  },
+  {
+   "lab": "anthropic",
+   "title": "Introducing Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "published": "2026-12-17T12:00:00Z",
+   "date_precision": "day",
+   "category": "Science",
+   "id": "98485e87b1",
+   "entities": []
+  },
+  {
+   "lab": "openai",
    "title": "PerfectTed is making AI everyone’s advantage",
    "url": "https://openai.com/business/customer-stories/perfectted",
    "published": "2026-12-17T00:00:00Z",
@@ -299,16 +319,6 @@
    "entities": []
   },
   {
-   "lab": "anthropic",
-   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "published": "2026-12-10T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements",
-   "id": "27d1cb96a5",
-   "entities": []
-  },
-  {
    "lab": "openai",
    "title": "Additional privacy information for Australian users",
    "url": "https://openai.com/policies/au-privacy-information",
@@ -316,6 +326,16 @@
    "date_precision": "time",
    "category": "",
    "id": "869e6acd58",
+   "entities": []
+  },
+  {
+   "lab": "anthropic",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "published": "2026-12-10T12:00:00Z",
+   "date_precision": "day",
+   "category": "Announcements",
+   "id": "27d1cb96a5",
    "entities": []
   },
   {
@@ -957,56 +977,6 @@
    "category": "Company",
    "id": "6cab9c8cd3",
    "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Introducing GPT-6.2 Astra and Sol",
-   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-   "published": "2026-11-17T17:45:00Z",
-   "date_precision": "time",
-   "category": "Product",
-   "id": "549a77347d",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Introducing ChatGPT for Sales",
-   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-   "published": "2026-11-17T08:00:00Z",
-   "date_precision": "time",
-   "category": "Product",
-   "id": "c6c361c53b",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Strengthening NATO and allied cyber defenses with AI",
-   "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-   "published": "2026-11-17T00:00:00Z",
-   "date_precision": "time",
-   "category": "Global Affairs",
-   "id": "590cb0b9c5",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Introducing OpenAI for Chile",
-   "url": "https://openai.com/index/introducing-openai-for-chile",
-   "published": "2026-11-17T00:00:00Z",
-   "date_precision": "time",
-   "category": "Global Affairs",
-   "id": "58da9c66b1",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Astra for Law leads in legal intelligence",
-   "url": "https://openai.com/index/astra-law-6-2",
-   "published": "2026-11-17T00:00:00Z",
-   "date_precision": "time",
-   "category": "Company",
-   "id": "0604bc2b50",
-   "entities": []
   }
  ],
  "edges": [
@@ -1078,6 +1048,12 @@
   },
   {
    "a": "cc87b25e86",
+   "b": "b14c2b6f42",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "b14c2b6f42",
    "b": "9c6dcac455",
    "type": "series",
    "label": "Codex"
@@ -1085,12 +1061,6 @@
   {
    "a": "9c6dcac455",
    "b": "e7d1442e16",
-   "type": "series",
-   "label": "Codex"
-  },
-  {
-   "a": "e7d1442e16",
-   "b": "b14c2b6f42",
    "type": "series",
    "label": "Codex"
   }
@@ -1164,21 +1134,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-17T11:38:53Z",
-   "items_fetched": 1473
+   "checked": "2026-12-18T11:15:17Z",
+   "items_fetched": 1474
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-17T11:38:53Z",
+   "checked": "2026-12-18T11:15:17Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-17T11:38:53Z",
-   "items_fetched": 32
+   "checked": "2026-12-18T11:15:17Z",
+   "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-17T11:38:53Z",
+ "fetched_at": "2026-12-18T11:15:17Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1198,8 +1168,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-17T00:00:00Z",
-  "end": "2026-12-17T11:38:58Z",
-  "feed_start": "2026-12-10T00:00:00Z"
+  "start": "2026-11-18T00:00:00Z",
+  "end": "2026-12-18T11:15:18Z",
+  "feed_start": "2026-12-11T00:00:00Z"
  }
 }
