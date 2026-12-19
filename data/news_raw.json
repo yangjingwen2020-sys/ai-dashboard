@@ -1,6 +1,70 @@
 {
  "items": [
   {
+   "lab": "anthropic",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "published": "2026-12-18T12:00:00Z",
+   "date_precision": "day",
+   "category": "Safeguards"
+  },
+  {
+   "lab": "openai",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "published": "2026-12-18T11:30:00Z",
+   "date_precision": "time",
+   "category": "Research"
+  },
+  {
+   "lab": "openai",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "published": "2026-12-18T08:00:00Z",
+   "date_precision": "time",
+   "category": "Engineering"
+  },
+  {
+   "lab": "openai",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published": "2026-12-18T08:00:00Z",
+   "date_precision": "time",
+   "category": "Release"
+  },
+  {
+   "lab": "openai",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "published": "2026-12-18T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "published": "2026-12-18T00:00:00Z",
+   "date_precision": "time",
+   "category": "Startup"
+  },
+  {
+   "lab": "openai",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "published": "2026-12-18T00:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "published": "2026-12-18T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
    "lab": "openai",
    "title": "Global post-election report",
    "url": "https://openai.com/index/global-post-election-report",
@@ -308,6 +372,14 @@
    "lab": "deepmind",
    "title": "Nano Banana 3 brings precise creative control to your images",
    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "published": "2026-12-08T14:20:38Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "deepmind",
+   "title": "Introducing Gemini Helium",
+   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
    "published": "2026-12-08T14:20:38Z",
    "date_precision": "time",
    "category": ""
@@ -1207,72 +1279,24 @@
    "published": "2026-11-04T14:30:00Z",
    "date_precision": "time",
    "category": "Company"
-  },
-  {
-   "lab": "openai",
-   "title": "A thousand fewer paths to root",
-   "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-   "published": "2026-11-04T08:00:00Z",
-   "date_precision": "time",
-   "category": "Security"
-  },
-  {
-   "lab": "openai",
-   "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-   "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-   "published": "2026-11-04T07:00:00Z",
-   "date_precision": "time",
-   "category": "Product"
-  },
-  {
-   "lab": "openai",
-   "title": "Introducing Images 2.6",
-   "url": "https://openai.com/index/introducing-images-2-6",
-   "published": "2026-11-04T00:00:00Z",
-   "date_precision": "time",
-   "category": "Product"
-  },
-  {
-   "lab": "openai",
-   "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-   "url": "https://openai.com/index/devrev-enterprise-self-service",
-   "published": "2026-11-04T00:00:00Z",
-   "date_precision": "time",
-   "category": "Startup"
-  },
-  {
-   "lab": "deepmind",
-   "title": "Agentic cheminformatics with Google Antigravity",
-   "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-   "published": "2026-11-03T17:01:49Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Accelerating engineering for the physical world",
-   "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-   "published": "2026-11-03T12:00:00Z",
-   "date_precision": "time",
-   "category": "Research"
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-18T11:15:17Z",
-   "items_fetched": 1474
+   "checked": "2026-12-19T10:43:58Z",
+   "items_fetched": 1481
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-18T11:15:17Z",
+   "checked": "2026-12-19T10:43:58Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-18T11:15:17Z",
+   "checked": "2026-12-19T10:43:58Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-18T11:15:17Z"
+ "fetched_at": "2026-12-19T10:43:58Z"
 }

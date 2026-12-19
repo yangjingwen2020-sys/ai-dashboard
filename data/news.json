@@ -1,6 +1,88 @@
 {
  "items": [
   {
+   "lab": "anthropic",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "published": "2026-12-18T12:00:00Z",
+   "date_precision": "day",
+   "category": "Safeguards",
+   "id": "1e81f7a864",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "published": "2026-12-18T11:30:00Z",
+   "date_precision": "time",
+   "category": "Research",
+   "id": "7937d54a3b",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "published": "2026-12-18T08:00:00Z",
+   "date_precision": "time",
+   "category": "Engineering",
+   "id": "d7e1ba763c",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published": "2026-12-18T08:00:00Z",
+   "date_precision": "time",
+   "category": "Release",
+   "id": "3aeade938f",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "published": "2026-12-18T00:00:00Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "82e2ef08ec",
+   "entities": [
+    "Codex"
+   ]
+  },
+  {
+   "lab": "openai",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "published": "2026-12-18T00:00:00Z",
+   "date_precision": "time",
+   "category": "Startup",
+   "id": "d0c14dbf5a",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "published": "2026-12-18T00:00:00Z",
+   "date_precision": "time",
+   "category": "Product",
+   "id": "73dd2a7b88",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "published": "2026-12-18T00:00:00Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "d89c0cd582",
+   "entities": []
+  },
+  {
    "lab": "openai",
    "title": "Global post-election report",
    "url": "https://openai.com/index/global-post-election-report",
@@ -396,6 +478,16 @@
    "date_precision": "time",
    "category": "",
    "id": "00e8920eed",
+   "entities": []
+  },
+  {
+   "lab": "deepmind",
+   "title": "Introducing Gemini Helium",
+   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "published": "2026-12-08T14:20:38Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "d0e0c3863b",
    "entities": []
   },
   {
@@ -859,124 +951,6 @@
    "category": "Guides",
    "id": "4b08ec5026",
    "entities": []
-  },
-  {
-   "lab": "deepmind",
-   "title": "Introducing Gemini 4 Neon",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "published": "2026-11-18T21:35:43Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "0c3c8b23c6",
-   "entities": [
-    "Gemini 4"
-   ]
-  },
-  {
-   "lab": "deepmind",
-   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-   "published": "2026-11-18T21:35:43Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "10efd2d033",
-   "entities": [
-    "Gemini 4"
-   ]
-  },
-  {
-   "lab": "deepmind",
-   "title": "Genie 4 is now available",
-   "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-   "published": "2026-11-18T18:13:42Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "652211f5c0",
-   "entities": []
-  },
-  {
-   "lab": "anthropic",
-   "title": "Anthropic prices initial public offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "published": "2026-11-18T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements",
-   "id": "909b75797c",
-   "entities": [
-    "Anthropic IPO"
-   ]
-  },
-  {
-   "lab": "openai",
-   "title": "The silent consensus",
-   "url": "https://openai.com/index/the-silent-consensus",
-   "published": "2026-11-18T10:00:00Z",
-   "date_precision": "time",
-   "category": "Intelligence Age",
-   "id": "e683d40fba",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-   "url": "https://openai.com/business/customer-stories/sumitomo-life",
-   "published": "2026-11-18T08:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "b527b6f0dd",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Research acceleration: The jagged frontier",
-   "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-   "published": "2026-11-18T08:00:00Z",
-   "date_precision": "time",
-   "category": "Research",
-   "id": "9fa731b0ef",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Inside the Codex sandbox",
-   "url": "https://openai.com/index/inside-the-codex-sandbox",
-   "published": "2026-11-18T08:00:00Z",
-   "date_precision": "time",
-   "category": "Engineering",
-   "id": "53f2a14376",
-   "entities": [
-    "Codex"
-   ]
-  },
-  {
-   "lab": "openai",
-   "title": "Managing frontier AI risk: From training to deployment",
-   "url": "https://openai.com/index/managing-frontier-ai-risk",
-   "published": "2026-11-18T06:00:00Z",
-   "date_precision": "time",
-   "category": "Safety and Alignment",
-   "id": "8b6ac2940f",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Advancing chip design with OpenAI models",
-   "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-   "published": "2026-11-18T00:00:00Z",
-   "date_precision": "time",
-   "category": "Research",
-   "id": "c7d3ecb006",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-   "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-   "published": "2026-11-18T00:00:00Z",
-   "date_precision": "time",
-   "category": "Company",
-   "id": "6cab9c8cd3",
-   "entities": []
   }
  ],
  "edges": [
@@ -993,40 +967,16 @@
    "label": "同一事件（标题相似度 1.00）"
   },
   {
-   "a": "0c3c8b23c6",
-   "b": "10efd2d033",
-   "type": "series",
-   "label": "Gemini 4"
-  },
-  {
-   "a": "10efd2d033",
-   "b": "c082269cff",
-   "type": "series",
-   "label": "Gemini 4"
-  },
-  {
    "a": "dd94f7af62",
    "b": "64c64f6e04",
    "type": "series",
    "label": "Google Antigravity"
   },
   {
-   "a": "909b75797c",
-   "b": "9afed0143c",
-   "type": "series",
-   "label": "Anthropic IPO"
-  },
-  {
    "a": "97eeb16efc",
    "b": "819f28e69b",
    "type": "series",
    "label": "密码学联合声明"
-  },
-  {
-   "a": "53f2a14376",
-   "b": "e29ac258c0",
-   "type": "series",
-   "label": "Codex"
   },
   {
    "a": "e29ac258c0",
@@ -1063,31 +1013,25 @@
    "b": "e7d1442e16",
    "type": "series",
    "label": "Codex"
+  },
+  {
+   "a": "e7d1442e16",
+   "b": "82e2ef08ec",
+   "type": "series",
+   "label": "Codex"
   }
  ],
  "clusters": [
   {
    "ids": [
-    "0c3c8b23c6",
-    "10efd2d033",
-    "c082269cff"
-   ],
-   "topics": [
-    "Gemini 4"
-   ],
-   "cross_lab": false,
-   "same_event": false
-  },
-  {
-   "ids": [
-    "53f2a14376",
     "e29ac258c0",
     "99b93f3e10",
     "6c7d117aaa",
     "cc87b25e86",
     "9c6dcac455",
     "e7d1442e16",
-    "b14c2b6f42"
+    "b14c2b6f42",
+    "82e2ef08ec"
    ],
    "topics": [
     "Codex"
@@ -1118,37 +1062,26 @@
    ],
    "cross_lab": false,
    "same_event": false
-  },
-  {
-   "ids": [
-    "909b75797c",
-    "9afed0143c"
-   ],
-   "topics": [
-    "Anthropic IPO"
-   ],
-   "cross_lab": false,
-   "same_event": false
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-18T11:15:17Z",
-   "items_fetched": 1474
+   "checked": "2026-12-19T10:43:58Z",
+   "items_fetched": 1481
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-18T11:15:17Z",
+   "checked": "2026-12-19T10:43:58Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-18T11:15:17Z",
+   "checked": "2026-12-19T10:43:58Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-18T11:15:17Z",
+ "fetched_at": "2026-12-19T10:43:58Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1168,8 +1101,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-18T00:00:00Z",
-  "end": "2026-12-18T11:15:18Z",
-  "feed_start": "2026-12-11T00:00:00Z"
+  "start": "2026-11-19T00:00:00Z",
+  "end": "2026-12-19T10:43:58Z",
+  "feed_start": "2026-12-12T00:00:00Z"
  }
 }

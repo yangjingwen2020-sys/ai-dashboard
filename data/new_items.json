@@ -1,21 +1,69 @@
 {
- "checked": "2026-12-18T11:15:17Z",
+ "checked": "2026-12-19T10:43:58Z",
  "new": [
   {
    "lab": "openai",
-   "title": "Global post-election report",
-   "url": "https://openai.com/index/global-post-election-report",
-   "published": "2026-12-17T17:00:00Z",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "published": "2026-12-18T11:30:00Z",
    "date_precision": "time",
-   "category": "Global Affairs"
+   "category": "Research"
+  },
+  {
+   "lab": "openai",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "published": "2026-12-18T08:00:00Z",
+   "date_precision": "time",
+   "category": "Engineering"
+  },
+  {
+   "lab": "openai",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published": "2026-12-18T08:00:00Z",
+   "date_precision": "time",
+   "category": "Release"
+  },
+  {
+   "lab": "openai",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "published": "2026-12-18T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "published": "2026-12-18T00:00:00Z",
+   "date_precision": "time",
+   "category": "Startup"
+  },
+  {
+   "lab": "openai",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "published": "2026-12-18T00:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "openai",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "published": "2026-12-18T00:00:00Z",
+   "date_precision": "time",
+   "category": ""
   },
   {
    "lab": "anthropic",
-   "title": "Introducing Claude Conjectures",
-   "url": "https://www.anthropic.com/conjectures",
-   "published": "2026-12-17T12:00:00Z",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "published": "2026-12-18T12:00:00Z",
    "date_precision": "day",
-   "category": "Science"
+   "category": "Safeguards"
   }
  ]
 }
