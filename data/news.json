@@ -857,48 +857,6 @@
    "category": "Research",
    "id": "de5cd1a6d5",
    "entities": []
-  },
-  {
-   "lab": "anthropic",
-   "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "published": "2026-11-20T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements",
-   "id": "9afed0143c",
-   "entities": [
-    "Anthropic IPO"
-   ]
-  },
-  {
-   "lab": "openai",
-   "title": "Combatting adversarial distillation",
-   "url": "https://openai.com/index/combatting-adversarial-distillation",
-   "published": "2026-11-20T10:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "3ea993db7e",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-   "url": "https://openai.com/business/customer-stories/hebbia",
-   "published": "2026-11-20T00:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "d15c456432",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Can AI help scientists identify promising drug candidates?",
-   "url": "https://openai.com/index/introducing-medchembench",
-   "published": "2026-11-20T00:00:00Z",
-   "date_precision": "time",
-   "category": "Research",
-   "id": "f4784c3040",
-   "entities": []
   }
  ],
  "edges": [
@@ -940,12 +898,6 @@
   },
   {
    "a": "cc87b25e86",
-   "b": "e7d1442e16",
-   "type": "series",
-   "label": "Codex"
-  },
-  {
-   "a": "e7d1442e16",
    "b": "b14c2b6f42",
    "type": "series",
    "label": "Codex"
@@ -958,6 +910,12 @@
   },
   {
    "a": "9c6dcac455",
+   "b": "e7d1442e16",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "e7d1442e16",
    "b": "82e2ef08ec",
    "type": "series",
    "label": "Codex"
@@ -1008,21 +966,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-20T10:46:20Z",
+   "checked": "2026-12-21T12:55:13Z",
    "items_fetched": 1481
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-20T10:46:20Z",
+   "checked": "2026-12-21T12:55:13Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-20T10:46:20Z",
+   "checked": "2026-12-21T12:55:13Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-20T10:46:20Z",
+ "fetched_at": "2026-12-21T12:55:13Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1042,8 +1000,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-20T00:00:00Z",
-  "end": "2026-12-20T10:46:21Z",
-  "feed_start": "2026-12-13T00:00:00Z"
+  "start": "2026-11-21T00:00:00Z",
+  "end": "2026-12-21T12:55:17Z",
+  "feed_start": "2026-12-14T00:00:00Z"
  }
 }

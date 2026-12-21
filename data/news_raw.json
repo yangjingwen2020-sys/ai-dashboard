@@ -1191,64 +1191,24 @@
    "published": "2026-11-09T00:00:00Z",
    "date_precision": "time",
    "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-   "url": "https://openai.com/index/partnering-with-hacktron",
-   "published": "2026-11-06T08:00:00Z",
-   "date_precision": "time",
-   "category": "Security"
-  },
-  {
-   "lab": "openai",
-   "title": "Measuring how AI agents handle everyday wet-lab science",
-   "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-   "published": "2026-11-06T00:00:00Z",
-   "date_precision": "time",
-   "category": "Publication"
-  },
-  {
-   "lab": "openai",
-   "title": "Cult.fit builds operational muscle with Codex",
-   "url": "https://openai.com/index/cultfit-builds-with-codex",
-   "published": "2026-11-05T20:00:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "deepmind",
-   "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-   "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-   "published": "2026-11-05T17:05:16Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Australian universities are creating AI-native graduates",
-   "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-   "published": "2026-11-05T17:00:00Z",
-   "date_precision": "time",
-   "category": "Company"
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-20T10:46:20Z",
+   "checked": "2026-12-21T12:55:13Z",
    "items_fetched": 1481
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-20T10:46:20Z",
+   "checked": "2026-12-21T12:55:13Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-20T10:46:20Z",
+   "checked": "2026-12-21T12:55:13Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-20T10:46:20Z"
+ "fetched_at": "2026-12-21T12:55:13Z"
 }
