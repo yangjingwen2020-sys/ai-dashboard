@@ -1,6 +1,96 @@
 {
  "items": [
   {
+   "lab": "openai",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "published": "2026-12-21T14:00:00Z",
+   "date_precision": "time",
+   "category": "Release",
+   "id": "6c6bf9729b",
+   "entities": []
+  },
+  {
+   "lab": "anthropic",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "published": "2026-12-21T12:00:00Z",
+   "date_precision": "day",
+   "category": "Announcements",
+   "id": "945597f485",
+   "entities": []
+  },
+  {
+   "lab": "anthropic",
+   "title": "Sharing our current approach to aligning Claude",
+   "url": "https://www.anthropic.com/research/aligning-claude",
+   "published": "2026-12-21T12:00:00Z",
+   "date_precision": "day",
+   "category": "Alignment",
+   "id": "4b2b099dde",
+   "entities": []
+  },
+  {
+   "lab": "anthropic",
+   "title": "Updating Claude’s constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "published": "2026-12-21T12:00:00Z",
+   "date_precision": "day",
+   "category": "Policy",
+   "id": "ab58cf1a13",
+   "entities": []
+  },
+  {
+   "lab": "anthropic",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "published": "2026-12-21T12:00:00Z",
+   "date_precision": "day",
+   "category": "Policy",
+   "id": "02568edd5c",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "published": "2026-12-21T06:00:00Z",
+   "date_precision": "time",
+   "category": "Science",
+   "id": "161319e6b5",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "published": "2026-12-21T05:44:00Z",
+   "date_precision": "time",
+   "category": "Publication",
+   "id": "f63c4d8b71",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "published": "2026-12-21T00:00:00Z",
+   "date_precision": "time",
+   "category": "Startup",
+   "id": "1c9692f315",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "published": "2026-12-21T00:00:00Z",
+   "date_precision": "time",
+   "category": "Product",
+   "id": "996a2b0ffa",
+   "entities": []
+  },
+  {
    "lab": "anthropic",
    "title": "Expanding our safeguards on AI research",
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -429,6 +519,18 @@
    "category": "Research",
    "id": "f21ee4ef23",
    "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "Firmware Vulnerability Research With Codex",
+   "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+   "published": "2026-12-10T00:00:00Z",
+   "date_precision": "time",
+   "category": "Guides",
+   "id": "2217be69bc",
+   "entities": [
+    "Codex"
+   ]
   },
   {
    "lab": "openai",
@@ -898,24 +1000,30 @@
   },
   {
    "a": "cc87b25e86",
+   "b": "2217be69bc",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "2217be69bc",
    "b": "b14c2b6f42",
    "type": "series",
    "label": "Codex"
   },
   {
    "a": "b14c2b6f42",
-   "b": "9c6dcac455",
-   "type": "series",
-   "label": "Codex"
-  },
-  {
-   "a": "9c6dcac455",
    "b": "e7d1442e16",
    "type": "series",
    "label": "Codex"
   },
   {
    "a": "e7d1442e16",
+   "b": "9c6dcac455",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "9c6dcac455",
    "b": "82e2ef08ec",
    "type": "series",
    "label": "Codex"
@@ -927,6 +1035,7 @@
     "99b93f3e10",
     "6c7d117aaa",
     "cc87b25e86",
+    "2217be69bc",
     "9c6dcac455",
     "e7d1442e16",
     "b14c2b6f42",
@@ -966,21 +1075,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-21T12:55:13Z",
-   "items_fetched": 1481
+   "checked": "2026-12-22T12:38:40Z",
+   "items_fetched": 1487
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-21T12:55:13Z",
+   "checked": "2026-12-22T12:38:40Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-21T12:55:13Z",
+   "checked": "2026-12-22T12:38:40Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-21T12:55:13Z",
+ "fetched_at": "2026-12-22T12:38:40Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1000,8 +1109,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-21T00:00:00Z",
-  "end": "2026-12-21T12:55:17Z",
-  "feed_start": "2026-12-14T00:00:00Z"
+  "start": "2026-11-22T00:00:00Z",
+  "end": "2026-12-22T12:38:40Z",
+  "feed_start": "2026-12-15T00:00:00Z"
  }
 }
