@@ -1,77 +1,37 @@
 {
- "checked": "2026-12-22T12:38:40Z",
+ "checked": "2026-12-23T12:15:05Z",
  "new": [
   {
    "lab": "openai",
-   "title": "Introducing OpenAI Voyager",
-   "url": "https://openai.com/index/voyager",
-   "published": "2026-12-21T14:00:00Z",
-   "date_precision": "time",
-   "category": "Release"
-  },
-  {
-   "lab": "openai",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "published": "2026-12-21T06:00:00Z",
-   "date_precision": "time",
-   "category": "Science"
-  },
-  {
-   "lab": "openai",
-   "title": "The next generation of game development",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "published": "2026-12-21T05:44:00Z",
-   "date_precision": "time",
-   "category": "Publication"
-  },
-  {
-   "lab": "openai",
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "published": "2026-12-21T00:00:00Z",
-   "date_precision": "time",
-   "category": "Startup"
-  },
-  {
-   "lab": "openai",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "published": "2026-12-21T00:00:00Z",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "published": "2026-12-22T19:00:00Z",
    "date_precision": "time",
    "category": "Product"
   },
   {
-   "lab": "anthropic",
-   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "published": "2026-12-21T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements"
+   "lab": "openai",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "published": "2026-12-22T12:00:00Z",
+   "date_precision": "time",
+   "category": "Safety and Alignment"
   },
   {
-   "lab": "anthropic",
-   "title": "Sharing our current approach to aligning Claude",
-   "url": "https://www.anthropic.com/research/aligning-claude",
-   "published": "2026-12-21T12:00:00Z",
-   "date_precision": "day",
-   "category": "Alignment"
+   "lab": "openai",
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "published": "2026-12-22T00:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
   },
   {
-   "lab": "anthropic",
-   "title": "Updating Claude’s constitution",
-   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-   "published": "2026-12-21T12:00:00Z",
-   "date_precision": "day",
-   "category": "Policy"
-  },
-  {
-   "lab": "anthropic",
-   "title": "Piloting a speed limit on AI self-improvement",
-   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "published": "2026-12-21T12:00:00Z",
-   "date_precision": "day",
-   "category": "Policy"
+   "lab": "deepmind",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "published": "2026-12-22T14:02:46Z",
+   "date_precision": "time",
+   "category": ""
   }
  ]
 }

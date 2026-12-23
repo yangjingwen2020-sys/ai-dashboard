@@ -2,6 +2,38 @@
  "items": [
   {
    "lab": "openai",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "published": "2026-12-22T19:00:00Z",
+   "date_precision": "time",
+   "category": "Product"
+  },
+  {
+   "lab": "deepmind",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "published": "2026-12-22T14:02:46Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
+   "lab": "openai",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "published": "2026-12-22T12:00:00Z",
+   "date_precision": "time",
+   "category": "Safety and Alignment"
+  },
+  {
+   "lab": "openai",
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "published": "2026-12-22T00:00:00Z",
+   "date_precision": "time",
+   "category": "Company"
+  },
+  {
+   "lab": "openai",
    "title": "Introducing OpenAI Voyager",
    "url": "https://openai.com/index/voyager",
    "published": "2026-12-21T14:00:00Z",
@@ -385,20 +417,20 @@
    "category": ""
   },
   {
-   "lab": "anthropic",
-   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "published": "2026-12-10T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements"
-  },
-  {
    "lab": "openai",
    "title": "Additional privacy information for Australian users",
    "url": "https://openai.com/policies/au-privacy-information",
    "published": "2026-12-10T12:00:00Z",
    "date_precision": "time",
    "category": ""
+  },
+  {
+   "lab": "anthropic",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "published": "2026-12-10T12:00:00Z",
+   "date_precision": "day",
+   "category": "Announcements"
   },
   {
    "lab": "openai",
@@ -1153,20 +1185,20 @@
    "category": ""
   },
   {
-   "lab": "anthropic",
-   "title": "Anthropic launches roadshow for proposed initial public offering",
-   "url": "https://www.anthropic.com/news/roadshow-launch",
-   "published": "2026-11-10T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements"
-  },
-  {
    "lab": "openai",
    "title": "Helping caregivers use AI in everyday life",
    "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
    "published": "2026-11-10T12:00:00Z",
    "date_precision": "time",
    "category": "Company"
+  },
+  {
+   "lab": "anthropic",
+   "title": "Anthropic launches roadshow for proposed initial public offering",
+   "url": "https://www.anthropic.com/news/roadshow-launch",
+   "published": "2026-11-10T12:00:00Z",
+   "date_precision": "day",
+   "category": "Announcements"
   },
   {
    "lab": "deepmind",
@@ -1276,19 +1308,19 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-22T12:38:40Z",
-   "items_fetched": 1487
+   "checked": "2026-12-23T12:15:05Z",
+   "items_fetched": 1490
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-22T12:38:40Z",
+   "checked": "2026-12-23T12:15:05Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-22T12:38:40Z",
+   "checked": "2026-12-23T12:15:05Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-22T12:38:40Z"
+ "fetched_at": "2026-12-23T12:15:05Z"
 }
