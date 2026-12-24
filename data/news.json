@@ -2,6 +2,26 @@
  "items": [
   {
    "lab": "openai",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "published": "2026-12-23T00:00:00Z",
+   "date_precision": "time",
+   "category": "Research",
+   "id": "47c8b33940",
+   "entities": []
+  },
+  {
+   "lab": "openai",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "published": "2026-12-23T00:00:00Z",
+   "date_precision": "time",
+   "category": "Safety and Alignment",
+   "id": "11af01232a",
+   "entities": []
+  },
+  {
+   "lab": "openai",
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "url": "https://openai.com/index/chatgpt-financial-services-updates",
    "published": "2026-12-22T19:00:00Z",
@@ -949,46 +969,6 @@
    "category": "",
    "id": "7a6462e387",
    "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "OpenAI and Cisco introduce Shirudo",
-   "url": "https://openai.com/index/introducing-shirudo",
-   "published": "2026-11-23T21:20:00Z",
-   "date_precision": "time",
-   "category": "Security",
-   "id": "1d0c151fef",
-   "entities": []
-  },
-  {
-   "lab": "deepmind",
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "published": "2026-11-23T16:59:40Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "9dddeb89e4",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Connected intelligence for in-house legal",
-   "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-   "published": "2026-11-23T08:00:00Z",
-   "date_precision": "time",
-   "category": "Webinars",
-   "id": "f8a4e02f42",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Richpanel helps companies automate 50% of support in 30 days",
-   "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-   "published": "2026-11-23T08:00:00Z",
-   "date_precision": "time",
-   "category": "Startup",
-   "id": "680b35173b",
-   "entities": []
   }
  ],
  "edges": [
@@ -1036,12 +1016,6 @@
   },
   {
    "a": "2217be69bc",
-   "b": "e7d1442e16",
-   "type": "series",
-   "label": "Codex"
-  },
-  {
-   "a": "e7d1442e16",
    "b": "9c6dcac455",
    "type": "series",
    "label": "Codex"
@@ -1054,6 +1028,12 @@
   },
   {
    "a": "b14c2b6f42",
+   "b": "e7d1442e16",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "e7d1442e16",
    "b": "82e2ef08ec",
    "type": "series",
    "label": "Codex"
@@ -1105,21 +1085,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-23T12:15:05Z",
-   "items_fetched": 1490
+   "checked": "2026-12-24T12:23:16Z",
+   "items_fetched": 1492
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-23T12:15:05Z",
+   "checked": "2026-12-24T12:23:16Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-23T12:15:05Z",
+   "checked": "2026-12-24T12:23:16Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-23T12:15:05Z",
+ "fetched_at": "2026-12-24T12:23:16Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1139,8 +1119,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-23T00:00:00Z",
-  "end": "2026-12-23T12:15:06Z",
-  "feed_start": "2026-12-16T00:00:00Z"
+  "start": "2026-11-24T00:00:00Z",
+  "end": "2026-12-24T12:23:20Z",
+  "feed_start": "2026-12-17T00:00:00Z"
  }
 }

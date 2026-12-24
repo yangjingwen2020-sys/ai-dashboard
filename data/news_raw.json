@@ -2,6 +2,22 @@
  "items": [
   {
    "lab": "openai",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "published": "2026-12-23T00:00:00Z",
+   "date_precision": "time",
+   "category": "Research"
+  },
+  {
+   "lab": "openai",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "published": "2026-12-23T00:00:00Z",
+   "date_precision": "time",
+   "category": "Safety and Alignment"
+  },
+  {
+   "lab": "openai",
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "url": "https://openai.com/index/chatgpt-financial-services-updates",
    "published": "2026-12-22T19:00:00Z",
@@ -1271,56 +1287,24 @@
    "published": "2026-11-09T13:00:00Z",
    "date_precision": "time",
    "category": "Safety and Alignment"
-  },
-  {
-   "lab": "anthropic",
-   "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-   "published": "2026-11-09T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements"
-  },
-  {
-   "lab": "openai",
-   "title": "CodeRabbit scales agentic software development and ships 20x more",
-   "url": "https://openai.com/index/coderabbit-codex-daybreak",
-   "published": "2026-11-09T08:00:00Z",
-   "date_precision": "time",
-   "category": "Startup"
-  },
-  {
-   "lab": "openai",
-   "title": "Kuken Industries searches 70 years of drawings in minutes",
-   "url": "https://openai.com/index/kuken",
-   "published": "2026-11-09T08:00:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "How VistaPrint helps small businesses get the word out",
-   "url": "https://openai.com/ads/customers/vistaprint",
-   "published": "2026-11-09T00:00:00Z",
-   "date_precision": "time",
-   "category": ""
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-23T12:15:05Z",
-   "items_fetched": 1490
+   "checked": "2026-12-24T12:23:16Z",
+   "items_fetched": 1492
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-23T12:15:05Z",
+   "checked": "2026-12-24T12:23:16Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-23T12:15:05Z",
+   "checked": "2026-12-24T12:23:16Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-23T12:15:05Z"
+ "fetched_at": "2026-12-24T12:23:16Z"
 }
