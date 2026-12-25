@@ -1191,120 +1191,24 @@
    "published": "2026-11-10T16:03:47Z",
    "date_precision": "time",
    "category": ""
-  },
-  {
-   "lab": "deepmind",
-   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-   "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-   "published": "2026-11-10T12:02:28Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Helping caregivers use AI in everyday life",
-   "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-   "published": "2026-11-10T12:00:00Z",
-   "date_precision": "time",
-   "category": "Company"
-  },
-  {
-   "lab": "anthropic",
-   "title": "Anthropic launches roadshow for proposed initial public offering",
-   "url": "https://www.anthropic.com/news/roadshow-launch",
-   "published": "2026-11-10T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements"
-  },
-  {
-   "lab": "deepmind",
-   "title": "Opening the datasets behind our AI weather models",
-   "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-   "published": "2026-11-10T11:13:04Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Introducing Businesses in ChatGPT",
-   "url": "https://openai.com/index/introducing-businesses-chatgpt",
-   "published": "2026-11-10T10:00:00Z",
-   "date_precision": "time",
-   "category": "Product"
-  },
-  {
-   "lab": "openai",
-   "title": "Closing the AI guidance gap in education",
-   "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-   "published": "2026-11-10T09:00:00Z",
-   "date_precision": "time",
-   "category": "Company"
-  },
-  {
-   "lab": "openai",
-   "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-   "url": "https://openai.com/index/singapore-airlines-travel-work",
-   "published": "2026-11-10T08:00:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Work at the Frontier: AI’s effect on freelance work",
-   "url": "https://openai.com/index/ai-effect-on-freelance-work",
-   "published": "2026-11-10T07:00:00Z",
-   "date_precision": "time",
-   "category": "Company"
-  },
-  {
-   "lab": "openai",
-   "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-   "url": "https://openai.com/index/cogent-security",
-   "published": "2026-11-10T00:00:00Z",
-   "date_precision": "time",
-   "category": "Startup"
-  },
-  {
-   "lab": "deepmind",
-   "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-   "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-   "published": "2026-11-09T19:51:47Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "ChatGPT Enterprise now available in AWS Marketplace",
-   "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-   "published": "2026-11-09T19:00:00Z",
-   "date_precision": "time",
-   "category": "Product"
-  },
-  {
-   "lab": "openai",
-   "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-   "url": "https://openai.com/index/control-room",
-   "published": "2026-11-09T13:00:00Z",
-   "date_precision": "time",
-   "category": "Safety and Alignment"
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-24T12:23:16Z",
+   "checked": "2026-12-25T12:09:33Z",
    "items_fetched": 1492
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-24T12:23:16Z",
+   "checked": "2026-12-25T12:09:33Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-24T12:23:16Z",
+   "checked": "2026-12-25T12:09:33Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-24T12:23:16Z"
+ "fetched_at": "2026-12-25T12:09:33Z"
 }

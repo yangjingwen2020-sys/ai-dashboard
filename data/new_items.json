@@ -1,21 +1,4 @@
 {
- "checked": "2026-12-24T12:23:16Z",
- "new": [
-  {
-   "lab": "openai",
-   "title": "Animating worlds",
-   "url": "https://openai.com/index/animating-worlds",
-   "published": "2026-12-23T00:00:00Z",
-   "date_precision": "time",
-   "category": "Research"
-  },
-  {
-   "lab": "openai",
-   "title": "A Sonnet for Another Machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "published": "2026-12-23T00:00:00Z",
-   "date_precision": "time",
-   "category": "Safety and Alignment"
-  }
- ]
+ "checked": "2026-12-25T12:09:33Z",
+ "new": []
 }

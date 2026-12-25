@@ -905,70 +905,6 @@
    "category": "",
    "id": "e1c113cf7e",
    "entities": []
-  },
-  {
-   "lab": "deepmind",
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "published": "2026-11-24T13:07:53Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "dd94f7af62",
-   "entities": [
-    "Google Antigravity"
-   ]
-  },
-  {
-   "lab": "openai",
-   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-   "published": "2026-11-24T13:00:00Z",
-   "date_precision": "time",
-   "category": "Science",
-   "id": "3c6728c1bf",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Searching for distant planets with Astra",
-   "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-   "published": "2026-11-24T11:00:00Z",
-   "date_precision": "time",
-   "category": "Science",
-   "id": "f3aa9260f1",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Clay helps sales teams win with Codex and ChatGPT",
-   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-   "published": "2026-11-24T00:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "99b93f3e10",
-   "entities": [
-    "Codex"
-   ]
-  },
-  {
-   "lab": "openai",
-   "title": "How Intentful uses dots to make more time for growth",
-   "url": "https://openai.com/business/customer-stories/intentful-dots",
-   "published": "2026-11-24T00:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "ec442b764e",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "url": "https://openai.com/business/customer-stories/ifood",
-   "published": "2026-11-24T00:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "7a6462e387",
-   "entities": []
   }
  ],
  "edges": [
@@ -985,22 +921,10 @@
    "label": "同一事件（标题相似度 1.00）"
   },
   {
-   "a": "dd94f7af62",
-   "b": "64c64f6e04",
-   "type": "series",
-   "label": "Google Antigravity"
-  },
-  {
    "a": "97eeb16efc",
    "b": "819f28e69b",
    "type": "series",
    "label": "密码学联合声明"
-  },
-  {
-   "a": "99b93f3e10",
-   "b": "6c7d117aaa",
-   "type": "series",
-   "label": "Codex"
   },
   {
    "a": "6c7d117aaa",
@@ -1016,24 +940,24 @@
   },
   {
    "a": "2217be69bc",
-   "b": "9c6dcac455",
-   "type": "series",
-   "label": "Codex"
-  },
-  {
-   "a": "9c6dcac455",
-   "b": "b14c2b6f42",
-   "type": "series",
-   "label": "Codex"
-  },
-  {
-   "a": "b14c2b6f42",
    "b": "e7d1442e16",
    "type": "series",
    "label": "Codex"
   },
   {
    "a": "e7d1442e16",
+   "b": "b14c2b6f42",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "b14c2b6f42",
+   "b": "9c6dcac455",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "9c6dcac455",
    "b": "82e2ef08ec",
    "type": "series",
    "label": "Codex"
@@ -1042,7 +966,6 @@
  "clusters": [
   {
    "ids": [
-    "99b93f3e10",
     "6c7d117aaa",
     "cc87b25e86",
     "2217be69bc",
@@ -1069,37 +992,26 @@
    ],
    "cross_lab": true,
    "same_event": true
-  },
-  {
-   "ids": [
-    "dd94f7af62",
-    "64c64f6e04"
-   ],
-   "topics": [
-    "Google Antigravity"
-   ],
-   "cross_lab": false,
-   "same_event": false
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-24T12:23:16Z",
+   "checked": "2026-12-25T12:09:33Z",
    "items_fetched": 1492
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-24T12:23:16Z",
+   "checked": "2026-12-25T12:09:33Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-24T12:23:16Z",
+   "checked": "2026-12-25T12:09:33Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-24T12:23:16Z",
+ "fetched_at": "2026-12-25T12:09:33Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1119,8 +1031,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-24T00:00:00Z",
-  "end": "2026-12-24T12:23:20Z",
-  "feed_start": "2026-12-17T00:00:00Z"
+  "start": "2026-11-25T00:00:00Z",
+  "end": "2026-12-25T12:09:33Z",
+  "feed_start": "2026-12-18T00:00:00Z"
  }
 }
