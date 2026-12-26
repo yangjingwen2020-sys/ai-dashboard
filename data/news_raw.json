@@ -1167,48 +1167,24 @@
    "published": "2026-11-11T15:00:15Z",
    "date_precision": "time",
    "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "ChatGPT Plus for veterans and servicemembers",
-   "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-   "published": "2026-11-11T08:00:00Z",
-   "date_precision": "time",
-   "category": "Company"
-  },
-  {
-   "lab": "openai",
-   "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-   "url": "https://openai.com/index/jiostar-vijay-seshadri",
-   "published": "2026-11-11T00:00:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "deepmind",
-   "title": "Gemini 4 Carbon is now available",
-   "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-   "published": "2026-11-10T16:03:47Z",
-   "date_precision": "time",
-   "category": ""
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-25T12:09:33Z",
+   "checked": "2026-12-26T11:38:35Z",
    "items_fetched": 1492
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-25T12:09:33Z",
+   "checked": "2026-12-26T11:38:35Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-25T12:09:33Z",
+   "checked": "2026-12-26T11:38:35Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-25T12:09:33Z"
+ "fetched_at": "2026-12-26T11:38:35Z"
 }
