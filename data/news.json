@@ -940,24 +940,24 @@
   },
   {
    "a": "2217be69bc",
-   "b": "e7d1442e16",
-   "type": "series",
-   "label": "Codex"
-  },
-  {
-   "a": "e7d1442e16",
-   "b": "b14c2b6f42",
-   "type": "series",
-   "label": "Codex"
-  },
-  {
-   "a": "b14c2b6f42",
    "b": "9c6dcac455",
    "type": "series",
    "label": "Codex"
   },
   {
    "a": "9c6dcac455",
+   "b": "b14c2b6f42",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "b14c2b6f42",
+   "b": "e7d1442e16",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "e7d1442e16",
    "b": "82e2ef08ec",
    "type": "series",
    "label": "Codex"
@@ -997,21 +997,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-26T11:38:35Z",
+   "checked": "2026-12-27T11:45:22Z",
    "items_fetched": 1492
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-26T11:38:35Z",
+   "checked": "2026-12-27T11:45:22Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-26T11:38:35Z",
+   "checked": "2026-12-27T11:45:22Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-26T11:38:35Z",
+ "fetched_at": "2026-12-27T11:45:22Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1031,8 +1031,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-26T00:00:00Z",
-  "end": "2026-12-26T11:38:35Z",
-  "feed_start": "2026-12-19T00:00:00Z"
+  "start": "2026-11-27T00:00:00Z",
+  "end": "2026-12-27T11:45:23Z",
+  "feed_start": "2026-12-20T00:00:00Z"
  }
 }

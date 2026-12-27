@@ -1127,64 +1127,24 @@
    "published": "2026-11-12T12:00:00Z",
    "date_precision": "time",
    "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Holiday Extras is rethinking what it can build with Codex",
-   "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-   "published": "2026-11-12T09:30:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Supporting research on AI and children’s safety",
-   "url": "https://openai.com/index/children-first-declaration",
-   "published": "2026-11-12T00:00:00Z",
-   "date_precision": "time",
-   "category": "Global Affairs"
-  },
-  {
-   "lab": "openai",
-   "title": "ChatGPT Ads increases its market presence in 44 countries",
-   "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-   "published": "2026-11-12T00:00:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Gilbert + Tobin rethinks the business of law with AI",
-   "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-   "published": "2026-11-12T00:00:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "deepmind",
-   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "published": "2026-11-11T15:00:15Z",
-   "date_precision": "time",
-   "category": ""
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-26T11:38:35Z",
+   "checked": "2026-12-27T11:45:22Z",
    "items_fetched": 1492
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-26T11:38:35Z",
+   "checked": "2026-12-27T11:45:22Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-26T11:38:35Z",
+   "checked": "2026-12-27T11:45:22Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-26T11:38:35Z"
+ "fetched_at": "2026-12-27T11:45:22Z"
 }
