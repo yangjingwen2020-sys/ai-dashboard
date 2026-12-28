@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "lab": "deepmind",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "published": "2026-12-27T14:50:31Z",
+   "date_precision": "time",
+   "category": "",
+   "id": "7ae5d5093d",
+   "entities": []
+  },
+  {
    "lab": "openai",
    "title": "Animating worlds",
    "url": "https://openai.com/index/animating-worlds",
@@ -946,18 +956,18 @@
   },
   {
    "a": "9c6dcac455",
-   "b": "b14c2b6f42",
-   "type": "series",
-   "label": "Codex"
-  },
-  {
-   "a": "b14c2b6f42",
    "b": "e7d1442e16",
    "type": "series",
    "label": "Codex"
   },
   {
    "a": "e7d1442e16",
+   "b": "b14c2b6f42",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "b14c2b6f42",
    "b": "82e2ef08ec",
    "type": "series",
    "label": "Codex"
@@ -997,21 +1007,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-27T11:45:22Z",
+   "checked": "2026-12-28T14:10:43Z",
    "items_fetched": 1492
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-27T11:45:22Z",
+   "checked": "2026-12-28T14:10:43Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-27T11:45:22Z",
+   "checked": "2026-12-28T14:10:43Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-27T11:45:22Z",
+ "fetched_at": "2026-12-28T14:10:43Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1031,8 +1041,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-27T00:00:00Z",
-  "end": "2026-12-27T11:45:23Z",
-  "feed_start": "2026-12-20T00:00:00Z"
+  "start": "2026-11-28T00:00:00Z",
+  "end": "2026-12-28T14:10:48Z",
+  "feed_start": "2026-12-21T00:00:00Z"
  }
 }

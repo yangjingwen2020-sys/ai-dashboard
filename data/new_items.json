@@ -1,4 +1,13 @@
 {
- "checked": "2026-12-27T11:45:22Z",
- "new": []
+ "checked": "2026-12-28T14:10:43Z",
+ "new": [
+  {
+   "lab": "deepmind",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "published": "2026-12-27T14:50:31Z",
+   "date_precision": "time",
+   "category": ""
+  }
+ ]
 }

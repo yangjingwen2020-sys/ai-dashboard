@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "lab": "deepmind",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "published": "2026-12-27T14:50:31Z",
+   "date_precision": "time",
+   "category": ""
+  },
+  {
    "lab": "openai",
    "title": "Animating worlds",
    "url": "https://openai.com/index/animating-worlds",
@@ -1095,56 +1103,24 @@
    "published": "2026-11-13T15:00:00Z",
    "date_precision": "time",
    "category": "Product"
-  },
-  {
-   "lab": "openai",
-   "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-   "url": "https://openai.com/business/customer-stories/shield",
-   "published": "2026-11-13T08:00:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-   "url": "https://openai.com/business/customer-stories/amplitude",
-   "published": "2026-11-12T20:00:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "deepmind",
-   "title": "Introducing Gemini 4 Hydrogen",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-   "published": "2026-11-12T18:00:50Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Gondola doubles revenue as its team builds more with Codex",
-   "url": "https://openai.com/business/customer-stories/gondola",
-   "published": "2026-11-12T12:00:00Z",
-   "date_precision": "time",
-   "category": ""
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-27T11:45:22Z",
+   "checked": "2026-12-28T14:10:43Z",
    "items_fetched": 1492
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-27T11:45:22Z",
+   "checked": "2026-12-28T14:10:43Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-27T11:45:22Z",
+   "checked": "2026-12-28T14:10:43Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-27T11:45:22Z"
+ "fetched_at": "2026-12-28T14:10:43Z"
 }
