@@ -956,18 +956,18 @@
   },
   {
    "a": "9c6dcac455",
-   "b": "e7d1442e16",
-   "type": "series",
-   "label": "Codex"
-  },
-  {
-   "a": "e7d1442e16",
    "b": "b14c2b6f42",
    "type": "series",
    "label": "Codex"
   },
   {
    "a": "b14c2b6f42",
+   "b": "e7d1442e16",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "e7d1442e16",
    "b": "82e2ef08ec",
    "type": "series",
    "label": "Codex"
@@ -1007,21 +1007,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-29T13:28:57Z",
+   "checked": "2026-12-30T12:46:46Z",
    "items_fetched": 1492
   },
   "deepmind": {
-   "ok": true,
-   "checked": "2026-12-29T13:28:57Z",
-   "items_fetched": 100
+   "ok": false,
+   "checked": "2026-12-30T12:46:46Z",
+   "error": "not XML, starts with: '\\x1f�\\x08\\x00\\x00\\x00\\x00\\x00\\x02�Խ��ض&���\\x02K+��NE\"f��F\\x19�<����$�@\\x03h`�կQ�WO��ڒ\\x00�\\x10�\\x01�~�'"
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-29T13:28:57Z",
+   "checked": "2026-12-30T12:46:46Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-29T13:28:57Z",
+ "fetched_at": "2026-12-30T12:46:46Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -1041,8 +1041,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-11-29T00:00:00Z",
-  "end": "2026-12-29T13:29:09Z",
-  "feed_start": "2026-12-22T00:00:00Z"
+  "start": "2026-11-30T00:00:00Z",
+  "end": "2026-12-30T12:47:11Z",
+  "feed_start": "2026-12-23T00:00:00Z"
  }
 }
