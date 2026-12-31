@@ -1015,104 +1015,24 @@
    "published": "2026-11-16T17:00:00Z",
    "date_precision": "time",
    "category": "Safety and Alignment"
-  },
-  {
-   "lab": "openai",
-   "title": "Science at the Frontier: How scientists use ChatGPT",
-   "url": "https://openai.com/index/science-at-the-frontier",
-   "published": "2026-11-16T12:00:00Z",
-   "date_precision": "time",
-   "category": "Research"
-  },
-  {
-   "lab": "openai",
-   "title": "How Revolut raises ambition without lowering the bar",
-   "url": "https://openai.com/business/customer-stories/revolut",
-   "published": "2026-11-16T09:30:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-   "url": "https://openai.com/index/lvmh-media-division-partnership",
-   "published": "2026-11-16T09:00:00Z",
-   "date_precision": "time",
-   "category": "Company"
-  },
-  {
-   "lab": "openai",
-   "title": "Our first phase of embedded assessments",
-   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-   "published": "2026-11-16T08:00:00Z",
-   "date_precision": "time",
-   "category": "Safety and Alignment"
-  },
-  {
-   "lab": "openai",
-   "title": "More ways to move care forward with ChatGPT for Healthcare",
-   "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-   "published": "2026-11-16T06:00:00Z",
-   "date_precision": "time",
-   "category": "Product"
-  },
-  {
-   "lab": "openai",
-   "title": "Advancing computer-use agents for healthcare teams",
-   "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-   "published": "2026-11-16T06:00:00Z",
-   "date_precision": "time",
-   "category": "Product"
-  },
-  {
-   "lab": "openai",
-   "title": "The King’s Trust and OpenAI launch £1m partnership",
-   "url": "https://openai.com/index/the-kings-trust-and-openai",
-   "published": "2026-11-16T00:00:00Z",
-   "date_precision": "time",
-   "category": "Global Affairs"
-  },
-  {
-   "lab": "openai",
-   "title": "At Holiday Extras, dots get to work before anyone asks",
-   "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-   "published": "2026-11-16T00:00:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "A step toward defining the Standard Model on a lattice",
-   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-   "published": "2026-11-15T22:00:01Z",
-   "date_precision": "time",
-   "category": "Science"
-  },
-  {
-   "lab": "openai",
-   "title": "Our new blog for science",
-   "url": "https://openai.com/index/our-new-blog-for-science",
-   "published": "2026-11-15T22:00:00Z",
-   "date_precision": "time",
-   "category": "Science"
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-30T12:46:46Z",
+   "checked": "2026-12-31T13:01:53Z",
    "items_fetched": 1492
   },
   "deepmind": {
-   "ok": false,
-   "checked": "2026-12-30T12:46:46Z",
-   "error": "not XML, starts with: '\\x1f�\\x08\\x00\\x00\\x00\\x00\\x00\\x02�Խ��ض&���\\x02K+��NE\"f��F\\x19�<����$�@\\x03h`�կQ�WO��ڒ\\x00�\\x10�\\x01�~�'"
+   "ok": true,
+   "checked": "2026-12-31T13:01:53Z",
+   "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-30T12:46:46Z",
+   "checked": "2026-12-31T13:01:53Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-30T12:46:46Z"
+ "fetched_at": "2026-12-31T13:01:53Z"
 }
