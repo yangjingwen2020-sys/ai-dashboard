@@ -967,72 +967,24 @@
    "published": "2026-11-17T17:45:00Z",
    "date_precision": "time",
    "category": "Product"
-  },
-  {
-   "lab": "openai",
-   "title": "Introducing ChatGPT for Sales",
-   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-   "published": "2026-11-17T08:00:00Z",
-   "date_precision": "time",
-   "category": "Product"
-  },
-  {
-   "lab": "openai",
-   "title": "Strengthening NATO and allied cyber defenses with AI",
-   "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-   "published": "2026-11-17T00:00:00Z",
-   "date_precision": "time",
-   "category": "Global Affairs"
-  },
-  {
-   "lab": "openai",
-   "title": "Introducing OpenAI for Chile",
-   "url": "https://openai.com/index/introducing-openai-for-chile",
-   "published": "2026-11-17T00:00:00Z",
-   "date_precision": "time",
-   "category": "Global Affairs"
-  },
-  {
-   "lab": "openai",
-   "title": "Astra for Law leads in legal intelligence",
-   "url": "https://openai.com/index/astra-law-6-2",
-   "published": "2026-11-17T00:00:00Z",
-   "date_precision": "time",
-   "category": "Company"
-  },
-  {
-   "lab": "openai",
-   "title": "Broadening access to AI for scientists",
-   "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-   "published": "2026-11-16T17:00:00Z",
-   "date_precision": "time",
-   "category": "Research"
-  },
-  {
-   "lab": "openai",
-   "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-   "url": "https://openai.com/index/strengthening-online-child-safety",
-   "published": "2026-11-16T17:00:00Z",
-   "date_precision": "time",
-   "category": "Safety and Alignment"
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-31T13:01:53Z",
+   "checked": "2027-01-01T13:37:09Z",
    "items_fetched": 1492
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-31T13:01:53Z",
+   "checked": "2027-01-01T13:37:09Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2026-12-31T13:01:53Z",
+   "checked": "2027-01-01T13:37:09Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2026-12-31T13:01:53Z"
+ "fetched_at": "2027-01-01T13:37:09Z"
 }
