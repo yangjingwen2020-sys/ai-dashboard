@@ -895,96 +895,24 @@
    "published": "2026-11-18T18:13:42Z",
    "date_precision": "time",
    "category": ""
-  },
-  {
-   "lab": "anthropic",
-   "title": "Anthropic prices initial public offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "published": "2026-11-18T12:00:00Z",
-   "date_precision": "day",
-   "category": "Announcements"
-  },
-  {
-   "lab": "openai",
-   "title": "The silent consensus",
-   "url": "https://openai.com/index/the-silent-consensus",
-   "published": "2026-11-18T10:00:00Z",
-   "date_precision": "time",
-   "category": "Intelligence Age"
-  },
-  {
-   "lab": "openai",
-   "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-   "url": "https://openai.com/business/customer-stories/sumitomo-life",
-   "published": "2026-11-18T08:00:00Z",
-   "date_precision": "time",
-   "category": ""
-  },
-  {
-   "lab": "openai",
-   "title": "Research acceleration: The jagged frontier",
-   "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-   "published": "2026-11-18T08:00:00Z",
-   "date_precision": "time",
-   "category": "Research"
-  },
-  {
-   "lab": "openai",
-   "title": "Inside the Codex sandbox",
-   "url": "https://openai.com/index/inside-the-codex-sandbox",
-   "published": "2026-11-18T08:00:00Z",
-   "date_precision": "time",
-   "category": "Engineering"
-  },
-  {
-   "lab": "openai",
-   "title": "Managing frontier AI risk: From training to deployment",
-   "url": "https://openai.com/index/managing-frontier-ai-risk",
-   "published": "2026-11-18T06:00:00Z",
-   "date_precision": "time",
-   "category": "Safety and Alignment"
-  },
-  {
-   "lab": "openai",
-   "title": "Advancing chip design with OpenAI models",
-   "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-   "published": "2026-11-18T00:00:00Z",
-   "date_precision": "time",
-   "category": "Research"
-  },
-  {
-   "lab": "openai",
-   "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-   "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-   "published": "2026-11-18T00:00:00Z",
-   "date_precision": "time",
-   "category": "Company"
-  },
-  {
-   "lab": "openai",
-   "title": "Introducing GPT-6.2 Astra and Sol",
-   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-   "published": "2026-11-17T17:45:00Z",
-   "date_precision": "time",
-   "category": "Product"
   }
  ],
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2027-01-01T13:37:09Z",
+   "checked": "2027-01-02T12:09:41Z",
    "items_fetched": 1492
   },
   "deepmind": {
    "ok": true,
-   "checked": "2027-01-01T13:37:09Z",
+   "checked": "2027-01-02T12:09:41Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2027-01-01T13:37:09Z",
+   "checked": "2027-01-02T12:09:41Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2027-01-01T13:37:09Z"
+ "fetched_at": "2027-01-02T12:09:41Z"
 }

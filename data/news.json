@@ -769,90 +769,6 @@
    "category": "",
    "id": "66a22631f3",
    "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "The demand for frontier intelligence",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "published": "2026-12-02T20:00:00Z",
-   "date_precision": "time",
-   "category": "Research",
-   "id": "f2921a4160",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "url": "https://openai.com/business/customer-stories/leave-a-nest",
-   "published": "2026-12-02T20:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "94e1925493",
-   "entities": []
-  },
-  {
-   "lab": "anthropic",
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-   "published": "2026-12-02T12:00:00Z",
-   "date_precision": "day",
-   "category": "Security",
-   "id": "276e5717ea",
-   "entities": [
-    "密码学联合声明"
-   ]
-  },
-  {
-   "lab": "openai",
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "published": "2026-12-02T08:00:00Z",
-   "date_precision": "time",
-   "category": "Security",
-   "id": "97eeb16efc",
-   "entities": [
-    "密码学联合声明"
-   ]
-  },
-  {
-   "lab": "openai",
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "published": "2026-12-02T01:05:00Z",
-   "date_precision": "time",
-   "category": "Company",
-   "id": "a7ba952ed8",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "url": "https://openai.com/business/customer-stories/godaddy",
-   "published": "2026-12-02T00:00:00Z",
-   "date_precision": "time",
-   "category": "",
-   "id": "257bab04e1",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Momentic builds software tests that adapt as products change",
-   "url": "https://openai.com/business/customer-stories/momentic",
-   "published": "2026-12-02T00:00:00Z",
-   "date_precision": "time",
-   "category": "Startup",
-   "id": "f9f78bf750",
-   "entities": []
-  },
-  {
-   "lab": "openai",
-   "title": "Bringing dots to more people in ChatGPT",
-   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "published": "2026-12-02T00:00:00Z",
-   "date_precision": "time",
-   "category": "Product",
-   "id": "472e764eb8",
-   "entities": []
   }
  ],
  "edges": [
@@ -861,18 +777,6 @@
    "b": "819f28e69b",
    "type": "same_event",
    "label": "同一事件（标题相似度 1.00）"
-  },
-  {
-   "a": "276e5717ea",
-   "b": "97eeb16efc",
-   "type": "same_event",
-   "label": "同一事件（标题相似度 1.00）"
-  },
-  {
-   "a": "97eeb16efc",
-   "b": "819f28e69b",
-   "type": "series",
-   "label": "密码学联合声明"
   },
   {
    "a": "6c7d117aaa",
@@ -894,18 +798,18 @@
   },
   {
    "a": "e7d1442e16",
-   "b": "b14c2b6f42",
-   "type": "series",
-   "label": "Codex"
-  },
-  {
-   "a": "b14c2b6f42",
    "b": "9c6dcac455",
    "type": "series",
    "label": "Codex"
   },
   {
    "a": "9c6dcac455",
+   "b": "b14c2b6f42",
+   "type": "series",
+   "label": "Codex"
+  },
+  {
+   "a": "b14c2b6f42",
    "b": "82e2ef08ec",
    "type": "series",
    "label": "Codex"
@@ -930,14 +834,10 @@
   },
   {
    "ids": [
-    "97eeb16efc",
-    "276e5717ea",
     "819f28e69b",
     "e60e38ec0b"
    ],
-   "topics": [
-    "密码学联合声明"
-   ],
+   "topics": [],
    "cross_lab": true,
    "same_event": true
   }
@@ -945,21 +845,21 @@
  "health": {
   "openai": {
    "ok": true,
-   "checked": "2027-01-01T13:37:09Z",
+   "checked": "2027-01-02T12:09:41Z",
    "items_fetched": 1492
   },
   "deepmind": {
    "ok": true,
-   "checked": "2027-01-01T13:37:09Z",
+   "checked": "2027-01-02T12:09:41Z",
    "items_fetched": 100
   },
   "anthropic": {
    "ok": true,
-   "checked": "2027-01-01T13:37:09Z",
+   "checked": "2027-01-02T12:09:41Z",
    "items_fetched": 30
   }
  },
- "fetched_at": "2027-01-01T13:37:09Z",
+ "fetched_at": "2027-01-02T12:09:41Z",
  "labs": {
   "openai": {
    "name": "OpenAI",
@@ -979,8 +879,8 @@
  },
  "seed_note": null,
  "window": {
-  "start": "2026-12-02T00:00:00Z",
-  "end": "2027-01-01T13:37:10Z",
-  "feed_start": "2026-12-25T00:00:00Z"
+  "start": "2026-12-03T00:00:00Z",
+  "end": "2027-01-02T12:09:41Z",
+  "feed_start": "2026-12-26T00:00:00Z"
  }
 }
